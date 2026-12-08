@@ -69,7 +69,6 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
     letter-spacing: var(--tracking-small);
 }
 .butn, .butn.butn-sm { font-size: var(--text-control); font-weight: 600; line-height: var(--leading-caption); }
-.engineering-home #home .cont h1,
 .project .caption h1,
 .project-case-study .caption h1,
 .privacy-content h1 {
@@ -80,11 +79,27 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
 }
 #contact .contact-title .main-color { font-style: italic; }
 
+.engineering-home #home .hero-name {
+    font-size: clamp(3.25rem, calc(2.25rem + 4vw), 6rem);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -.025em;
+    overflow-wrap: anywhere;
+}
+.engineering-home #home .hero-role {
+    font-size: clamp(1.375rem, calc(1rem + 1vw), 2rem);
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: var(--tracking-heading);
+    text-wrap: balance;
+}
+.engineering-home #home .hero-role strong { font-weight: 600; white-space: normal; }
 .engineering-home #home .hero-lead {
-    font-size: var(--text-body);
-    line-height: var(--leading-body-sm);
+    font-size: clamp(var(--text-subheading), calc(1rem + .28vw), var(--text-heading-sm));
+    line-height: 1.6;
     letter-spacing: var(--tracking-body);
-    max-width: 60ch;
+    max-width: 52ch;
+    text-wrap: pretty;
 }
 .engineering-home #home .hero-actions a {
     font-family: var(--font-inter-gs-inter-2020-11);
@@ -94,27 +109,19 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
     letter-spacing: var(--tracking-small);
 }
 .engineering-brand { font-size: var(--text-body-sm); }
-.engineering-home #home .hero-chip,
-.engineering-brand > span,
-.engineering-person span,
-.engineering-availability,
-.engineering-scroll,
-.integration-motion,
-.integration-api,
-.integration-node,
-.integration-node-type,
-.integration-hint,
-.integration-detail a {
+.engineering-brand > span {
     font-family: var(--font-inter-gs-inter-2020-11);
     font-size: var(--text-caption);
     line-height: var(--leading-caption);
     letter-spacing: var(--tracking-small);
 }
-.engineering-person p { font-size: var(--text-body-sm); line-height: var(--leading-body-sm); }
-.integration-heading h2 { font-size: var(--text-body-sm); line-height: var(--leading-subheading); letter-spacing: var(--tracking-small); }
-.integration-detail h3 { font-size: var(--text-subheading); line-height: var(--leading-subheading); }
-.integration-detail p { font-size: var(--text-body-sm); line-height: var(--leading-body-sm); letter-spacing: var(--tracking-small); }
-.integration-drawing text { font-family: var(--font-vela-sans); font-feature-settings: var(--font-primary-features); }
+.engineering-home #home .engineering-availability {
+    font-family: var(--font-inter-gs-inter-2020-11);
+    font-size: var(--text-body-sm);
+    line-height: 1.5;
+    letter-spacing: var(--tracking-body);
+}
+.engineering-person p { font-size: var(--text-body-sm); line-height: var(--leading-body); }
 
 .engineering-home #portfolio .sub-title,
 #resume .sec-head :is(h2, h3),
@@ -215,7 +222,7 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
 .footer-bottom-actions a { font-size: var(--text-caption); line-height: var(--leading-caption); }
 
 @media (max-width: 575px) {
-    .engineering-home #home .hero-actions a { flex-basis: auto; }
+    .engineering-home #home .hero-actions a { flex-basis: auto; font-size: var(--text-body-sm); }
     .engineering-home #portfolio .item:first-child h3 { font-size: var(--text-heading); line-height: var(--leading-heading); }
     .experience-card__heading h3 { font-size: var(--text-heading-sm); line-height: var(--leading-heading-sm); }
     #resume .resume-education-column .sec-head h3 { font-size: var(--text-heading) !important; line-height: var(--leading-heading); }

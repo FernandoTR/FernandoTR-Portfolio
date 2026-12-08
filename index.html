@@ -44,9 +44,9 @@
 
     <!-- Core Style Css -->
     <link rel="stylesheet" href="assets/css/style.css?v=20261113-typography">
-    <link rel="stylesheet" href="assets/css/engineering.css?v=20261113-handwriting">
+    <link rel="stylesheet" href="assets/css/engineering.css?v=20261208-role-handwriting">
     <link rel="stylesheet" href="assets/css/contact.css?v=20261113-typography">
-    <link rel="stylesheet" href="assets/css/typography.css?v=20261113-handwriting">
+    <link rel="stylesheet" href="assets/css/typography.css?v=20261208-core">
 
     <!-- Datos estructurados JSON-LD -->
     <script type="application/ld+json">
@@ -178,115 +178,169 @@
                     <!-- ==================== Start about ==================== -->
 
                     <div class="about section-padding mt-40" data-scroll-index="0" id="home">
+                        <div class="hero-floor" aria-hidden="true">
+                            <svg class="hero-floor-grid" focusable="false" width="100%" height="100%">
+                                <defs>
+                                    <path id="hero-floor-diamond" d="M0 24 42 0 84 24 42 48Z" fill="none"/>
+                                    <pattern id="hero-floor-grid" patternUnits="userSpaceOnUse" width="84" height="48">
+                                        <use href="#hero-floor-diamond" stroke="#aaa58c" stroke-width=".8"/>
+                                    </pattern>
+                                    <pattern id="hero-floor-amber" patternUnits="userSpaceOnUse" width="84" height="48">
+                                        <use href="#hero-floor-diamond" stroke="#e69955"/>
+                                    </pattern>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#hero-floor-grid)"/>
+                            </svg>
+                            <div class="hero-floor-light">
+                                <svg class="hero-floor-lit" focusable="false" width="100%" height="100%">
+                                    <rect width="100%" height="100%" fill="url(#hero-floor-amber)"/>
+                                </svg>
+                            </div>
+                        </div>
                         <div class="hero-copy">
                             <div class="cont">
-                                <!-- Original outline lettering; the text label provides the accessible name. -->
-                                <h1>Desarrollador <span class="main-color engineering-title hero-title-handwriting"><span class="hero-title-handwriting-label">Full Stack .NET</span><svg viewBox="0 0 640 96" width="640" height="96" aria-hidden="true" focusable="false"><g transform="translate(0 76)">
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 180ms" transform="translate(0.00 0)" d="M7.1 -0.96L7.01 -68.16L48.38 -68.16L48.48 -58.75L17.38 -58.75L17.38 -39.36L45.89 -39.36L45.98 -29.95L17.38 -29.95L17.38 -0.96L7.1 -0.96Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 315ms" transform="translate(48.67 0)" d="M25.44 -0.1Q20.06 -0.1 15.84 -2.5Q11.62 -4.9 9.22 -9.31Q6.82 -13.73 6.82 -19.78L6.82 -48.19L16.7 -48.19L16.7 -20.54Q16.7 -14.4 19.78 -11.47Q22.85 -8.54 28.22 -8.54Q34.37 -8.54 38.06 -12.62Q41.76 -16.7 41.76 -24.38L41.76 -48.19L51.65 -48.19L51.65 -0.96L41.95 -0.96L41.95 -8.06L40.42 -8.06Q39.07 -5.18 35.66 -2.64Q32.26 -0.1 25.44 -0.1Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 450ms" transform="translate(104.74 0)" d="M7.3 -0.96L7.3 -68.16L17.18 -68.16L17.18 -0.96L7.3 -0.96Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 585ms" transform="translate(126.34 0)" d="M7.3 -0.96L7.3 -68.16L17.18 -68.16L17.18 -0.96L7.3 -0.96Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 720ms" transform="translate(169.54 0)" d="M29.86 0.38Q22.27 0.38 16.42 -2.3Q10.56 -4.99 7.25 -10.22Q3.94 -15.46 3.94 -22.94L3.94 -25.34L14.21 -25.34L14.21 -22.94Q14.21 -15.74 18.48 -12.24Q22.75 -8.74 29.86 -8.74Q37.06 -8.74 40.7 -11.76Q44.35 -14.78 44.35 -19.58Q44.35 -22.75 42.67 -24.77Q40.99 -26.78 37.78 -27.98Q34.56 -29.18 30.14 -30.24L26.5 -31.1Q20.16 -32.64 15.41 -34.9Q10.66 -37.15 8.06 -40.9Q5.47 -44.64 5.47 -50.5Q5.47 -56.45 8.4 -60.67Q11.33 -64.9 16.51 -67.2Q21.7 -69.5 28.7 -69.5Q35.71 -69.5 41.23 -67.1Q46.75 -64.7 49.92 -60Q53.09 -55.3 53.09 -48.19L53.09 -44.74L42.91 -44.74L42.91 -48.19Q42.91 -52.51 41.09 -55.2Q39.26 -57.89 36.1 -59.14Q32.93 -60.38 28.7 -60.38Q22.56 -60.38 19.15 -57.84Q15.74 -55.3 15.74 -50.78Q15.74 -47.71 17.23 -45.74Q18.72 -43.78 21.6 -42.53Q24.48 -41.28 28.7 -40.32L32.35 -39.46Q38.88 -38.02 43.87 -35.76Q48.86 -33.5 51.74 -29.66Q54.62 -25.82 54.62 -19.78Q54.62 -13.73 51.55 -9.22Q48.48 -4.7 42.96 -2.16Q37.44 0.38 29.86 0.38Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 855ms" transform="translate(225.18 0)" d="M25.06 -0.96C22.18 -0.96 19.89 -1.82 18.19 -3.55Q15.65 -6.14 15.65 -10.46L15.65 -40.03L2.59 -39.94L2.69 -48.19L15.65 -48.19L15.65 -64.03L25.44 -63.94L25.44 -48.19L39.65 -48.19L39.74 -40.03L25.44 -39.94L25.44 -12.1Q25.44 -9.22 28.22 -9.22L38.02 -9.22L38.02 -0.96L25.06 -0.96Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 990ms" transform="translate(266.27 0)" d="M21.98 0.38Q16.9 0.38 12.91 -1.34Q8.93 -3.07 6.58 -6.43Q4.22 -9.79 4.22 -14.59Q4.22 -19.39 6.58 -22.66Q8.93 -25.92 13.01 -27.55Q17.09 -29.18 22.27 -29.18L36.77 -29.18L36.77 -32.26Q36.77 -36.38 34.22 -38.88Q31.68 -41.38 26.5 -41.38Q21.41 -41.38 18.72 -38.98Q16.03 -36.58 15.17 -32.74L5.95 -35.71Q7.1 -39.55 9.65 -42.67Q12.19 -45.79 16.42 -47.66Q20.64 -49.54 26.59 -49.54Q35.81 -49.54 41.09 -44.88Q46.37 -40.22 46.37 -31.58L46.37 -12.1Q46.37 -9.22 49.06 -9.22L53.09 -9.22L53.09 -0.96L45.7 -0.96C43.46 -0.96 41.65 -1.54 40.27 -2.69Q38.21 -4.42 38.21 -7.39L38.21 -7.68L36.67 -7.68Q36 -6.24 34.42 -4.32Q32.83 -2.4 29.86 -1.01Q26.88 0.38 21.98 0.38ZM23.42 -7.78Q29.38 -7.78 33.07 -11.18Q36.77 -14.59 36.77 -20.54L36.77 -21.5L22.85 -21.5Q18.91 -21.5 16.51 -19.82Q14.11 -18.14 14.11 -14.88Q14.11 -11.62 16.61 -9.7Q19.1 -7.78 23.42 -7.78Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 1125ms" transform="translate(318.65 0)" d="M29.28 0.38Q22.46 0.38 16.94 -2.5Q11.42 -5.38 8.21 -10.85Q4.99 -16.32 4.99 -24L4.99 -25.25Q4.99 -32.83 8.21 -38.3Q11.42 -43.78 16.94 -46.66Q22.46 -49.54 29.28 -49.54Q36.1 -49.54 40.9 -47.09Q45.7 -44.64 48.62 -40.51Q51.55 -36.38 52.32 -31.39L42.82 -29.38Q42.34 -32.54 40.8 -35.14Q39.26 -37.73 36.48 -39.26Q33.7 -40.8 29.47 -40.8Q25.34 -40.8 22.03 -38.93Q18.72 -37.06 16.8 -33.55Q14.88 -30.05 14.88 -25.06L14.88 -24.19Q14.88 -19.2 16.8 -15.65Q18.72 -12.1 22.03 -10.22Q25.34 -8.35 29.47 -8.35Q35.81 -8.35 39.02 -11.62Q42.24 -14.88 43.1 -19.87L52.7 -17.66Q51.55 -12.77 48.62 -8.64Q45.7 -4.51 40.9 -2.06Q36.1 0.38 29.28 0.38Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 1260ms" transform="translate(371.47 0)" d="M7.3 -0.96L7.3 -68.16L17.18 -68.16L17.18 -29.86L18.72 -29.86L37.34 -48.19L50.5 -48.19L26.5 -25.34L51.26 -0.96L38.3 -0.96L18.72 -20.64L17.18 -20.64L17.18 -0.96L7.3 -0.96Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 1395ms" transform="translate(443.08 0)" d="M13.25 0.38Q9.89 0.38 7.68 -1.78Q5.47 -3.94 5.47 -7.39Q5.38 -10.94 7.63 -13.1Q9.89 -15.26 13.25 -15.26Q16.61 -15.26 18.82 -13.06Q21.02 -10.85 21.02 -7.39Q21.02 -4.03 18.82 -1.82Q16.61 0.38 13.25 0.38Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 1530ms" transform="translate(463.59 0)" d="M7.01 -0.96L7.01 -68.16L26.88 -68.16L45.22 -7.87L46.75 -7.87L46.75 -68.16L57.02 -68.16L57.02 -0.96L37.15 -0.96L18.82 -61.34L17.28 -61.34L17.28 -0.96L7.01 -0.96Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 1665ms" transform="translate(524.74 0)" d="M7.1 -0.96L7.01 -68.16L49.25 -68.16L49.34 -58.75L17.38 -58.75L17.38 -39.46L46.56 -39.46L46.66 -30.05L17.38 -30.14L17.38 -10.37L49.73 -10.37L49.82 -0.96L7.1 -0.96Z"/>
-                                        <path class="hero-title-glyph" pathLength="1" style="--draw-delay: 1800ms" transform="translate(575.52 0)" d="M23.14 -0.96L23.04 -58.75L2.5 -58.75L2.4 -68.16L53.95 -68.16L54.05 -58.75L33.31 -58.75L33.41 -0.96L23.14 -0.96Z"/>
-                                    </g></svg></span></h1>
-                                <p class="hero-lead">Desarrollo sistemas empresariales y APIs escalables con .NET que simplifican la operación. Automatizo procesos, diseño integraciones entre plataformas y modernizo sistemas existentes para mejorar la calidad de los datos y el rendimiento.</p>
-                                <div class="d-flex flex-wrap hero-chips-wrap">
-                                    <span class="hero-chip"><img src="assets/imgs/skills/Microsoft_.NET.svg" alt="" width="20" height="20" aria-hidden="true">.NET</span>
-                                    <span class="hero-chip"><img src="assets/imgs/skills/sql-server.svg" alt="" width="20" height="20" aria-hidden="true">SQL Server</span>
-                                    <span class="hero-chip"><img src="assets/imgs/skills/SAP.svg" alt="" width="20" height="20" aria-hidden="true">SAP Business One</span>
-                                    <span class="hero-chip"><img src="assets/imgs/skills/salesforce.svg" alt="" width="20" height="20" aria-hidden="true">Salesforce</span>
-                                    <span class="hero-chip"><svg class="hero-chip-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></svg>APIs &amp; Integraciones</span>
-                                </div>
+                                <h1 class="hero-name">Fernando <span>Torres<span class="hero-name-stop" aria-hidden="true">.</span></span></h1>
+                                <p class="hero-role">Desarrollador <strong class="main-color engineering-title hero-title-handwriting"><span class="hero-role-label">Full Stack .NET</span></strong></p>
+                                <p class="hero-lead">Desarrollo e integro sistemas empresariales con .NET para automatizar procesos y mejorar la calidad de los datos.</p>
                             </div>
                             <div class="hero-actions">
                                 <a href="#portfolio" data-scroll-nav="1" class="hero-action-primary">Explorar proyectos <svg class="hero-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
                                 <a href="assets/docs/FernandoTorres_CV.pdf" target="_blank" rel="noopener noreferrer" class="hero-action-secondary" data-umami-event="cv_open" aria-label="Abrir CV de Fernando Torres en PDF">Abrir CV <svg class="hero-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                            </div>
+                            <div class="engineering-signature">
+                                <div class="engineering-person">
+                                    <img src="assets/imgs/header/0.jpg" alt="Fernando Torres" width="800" height="981" decoding="async">
+                                    <div>
+                                        <p>+10 años construyendo software empresarial</p>
+                                        <span class="engineering-availability"><span aria-hidden="true"></span>Abierto a oportunidades</span>
+                                    </div>
+                                </div>
                                 <div class="hero-social-links">
                                     <a class="hero-social-link" href="https://www.linkedin.com/in/fernandotorresrivera" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Fernando Torres en LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                                     <a class="hero-social-link" href="https://github.com/FernandoTR" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Fernando Torres en GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
                                 </div>
                             </div>
-
                         </div>
-                        <figure class="integration" data-integration data-active="salesforce" aria-labelledby="integration-title">
-                            <div class="integration-heading">
-                                <h2 id="integration-title">Sistemas que se conectan.</h2>
-                                <button class="integration-motion" type="button" aria-pressed="false" hidden></button>
-                            </div>
-                            <div class="integration-stage">
-                                <span class="integration-api" aria-hidden="true">APIs &amp; integraciones</span>
-                                <svg class="integration-drawing" viewBox="0 0 640 480" fill="none" aria-hidden="true" focusable="false">
+                        <section class="project-core" data-project-core aria-label="Proyectos en .NET">
+                            <div class="project-core-scene">
+                                <svg class="project-core-art" viewBox="0 0 1000 840" fill="none" aria-hidden="true" focusable="false">
                                     <defs>
-                                        <pattern id="integration-grid" width="48" height="28" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .5 -1 .5 320 40)">
-                                            <path d="M48 0H0V28" stroke="#bbbaa6" stroke-opacity=".12" stroke-width="1"/>
-                                        </pattern>
-                                        <linearGradient id="integration-metal" x1="220" y1="150" x2="440" y2="320" gradientUnits="userSpaceOnUse">
-                                            <stop stop-color="#36332b"/><stop offset="1" stop-color="#171918"/>
+                                        <clipPath id="core-orbit-back"><rect width="1000" height="365"/></clipPath>
+                                        <clipPath id="core-orbit-front"><rect y="365" width="1000" height="475"/></clipPath>
+                                        <linearGradient id="core-metal" x1="0" y1="0" x2="1" y2="1">
+                                            <stop stop-color="#454239"/><stop offset="1" stop-color="#1b1e1a"/>
                                         </linearGradient>
-                                        <linearGradient id="integration-edge" x1="210" y1="200" x2="430" y2="290" gradientUnits="userSpaceOnUse">
-                                            <stop stop-color="#f4c190"/><stop offset="1" stop-color="#715035"/>
+                                        <linearGradient id="core-edge">
+                                            <stop stop-color="#c2b49b"/><stop offset="1" stop-color="#625e51"/>
                                         </linearGradient>
+                                        <linearGradient id="core-side" x1="0" y1="0" x2="1" y2="0">
+                                            <stop stop-color="#393b32"/><stop offset=".5" stop-color="#20241e"/><stop offset="1" stop-color="#303329"/>
+                                        </linearGradient>
+                                        <linearGradient id="core-seam">
+                                            <stop stop-color="#f4c190"/><stop offset=".5" stop-color="#e69955"/><stop offset="1" stop-color="#af7140"/>
+                                        </linearGradient>
+                                        <!-- Rounded square in plan; the two visible walls share its projected corners. -->
+                                        <path id="core-wall" d="M-161 0A29.39 16.97 0 0 0-152.42 12L-20.78 88A29.39 16.97 0 0 0 20.78 88L152.42 12A29.39 16.97 0 0 0 161 0V10A29.39 16.97 0 0 1 152.42 22L20.78 98A29.39 16.97 0 0 1-20.78 98L-152.42 22A29.39 16.97 0 0 1-161 10Z"/>
+                                        <g id="core-face" transform="matrix(.866 .5 -.866 .5 0 0)">
+                                            <rect x="-100" y="-100" width="200" height="200" rx="24" fill="url(#core-metal)" stroke="url(#core-edge)" stroke-width="1"/>
+                                            <rect x="-94" y="-94" width="188" height="188" rx="18" stroke="#c2b49b" stroke-opacity=".28"/>
+                                        </g>
+                                        <g id="core-plate">
+                                            <use href="#core-wall" fill="url(#core-side)"/>
+                                            <use href="#core-face"/>
+                                        </g>
                                     </defs>
-                                    <path d="M12 220 320 42 628 220 320 448Z" fill="url(#integration-grid)"/>
-                                    <path class="integration-perimeter" d="M42 242 320 80 598 242 320 404Z" stroke="#55564b" stroke-dasharray="3 8"/>
-                                    <g class="integration-route" data-route="salesforce">
-                                        <path d="M116 152V206L255 286 320 248"/>
-                                        <path class="integration-pulse" pathLength="1000" d="M116 152V206L255 286 320 248"/>
-                                        <circle cx="116" cy="206" r="4"/>
+                                    <g class="project-core-orbits" clip-path="url(#core-orbit-back)">
+                                        <path id="core-orbit-inner" d="M900 365A400 240 0 1 1 100 365 400 240 0 1 1 900 365Z" stroke="#959282"/>
+                                        <path id="core-orbit-outer" d="M990 365A490 300 0 1 0 10 365 490 300 0 1 0 990 365Z" stroke="#959282" stroke-opacity=".75"/>
+                                        <g class="core-orbital-dots" fill="#e69955" stroke="#f4c190">
+                                            <circle r="5"><animateMotion begin="indefinite" dur="70s" repeatCount="indefinite" data-phase=".06"><mpath href="#core-orbit-inner"/></animateMotion></circle>
+                                            <circle r="4"><animateMotion begin="indefinite" dur="70s" repeatCount="indefinite" data-phase=".31"><mpath href="#core-orbit-inner"/></animateMotion></circle>
+                                            <circle r="5"><animateMotion begin="indefinite" dur="70s" repeatCount="indefinite" data-phase=".56"><mpath href="#core-orbit-inner"/></animateMotion></circle>
+                                            <circle r="4"><animateMotion begin="indefinite" dur="70s" repeatCount="indefinite" data-phase=".81"><mpath href="#core-orbit-inner"/></animateMotion></circle>
+                                            <circle r="4"><animateMotion begin="indefinite" dur="95s" repeatCount="indefinite" data-phase=".03"><mpath href="#core-orbit-outer"/></animateMotion></circle>
+                                            <circle r="5"><animateMotion begin="indefinite" dur="95s" repeatCount="indefinite" data-phase=".23"><mpath href="#core-orbit-outer"/></animateMotion></circle>
+                                            <circle r="4"><animateMotion begin="indefinite" dur="95s" repeatCount="indefinite" data-phase=".43"><mpath href="#core-orbit-outer"/></animateMotion></circle>
+                                            <circle r="5"><animateMotion begin="indefinite" dur="95s" repeatCount="indefinite" data-phase=".63"><mpath href="#core-orbit-outer"/></animateMotion></circle>
+                                            <circle r="4"><animateMotion begin="indefinite" dur="95s" repeatCount="indefinite" data-phase=".83"><mpath href="#core-orbit-outer"/></animateMotion></circle>
+                                        </g>
                                     </g>
-                                    <g class="integration-route" data-route="sap">
-                                        <path d="M522 264V302L426 358 320 296V248"/>
-                                        <path class="integration-pulse" pathLength="1000" d="M522 264V302L426 358 320 296V248"/>
-                                        <circle cx="522" cy="302" r="4"/>
+                                    <g class="project-core-routes">
+                                        <g class="core-connector" transform="translate(702 140)" style="--signal-distance:-40px;--signal-delay:0s">
+                                            <path d="M0 0H-40"/><circle class="core-connector-tip" cx="-40" r="2.6"/>
+                                            <circle class="core-connector-halo" r="8"/><circle class="core-connector-node" r="3.6"/>
+                                            <circle class="core-connector-bead" r="2.6"/>
+                                        </g>
+                                        <g class="core-connector" transform="translate(298 262)" style="--signal-distance:39px;--signal-delay:.25s">
+                                            <path d="M0 0H39"/><circle class="core-connector-tip" cx="39" r="2.6"/>
+                                            <circle class="core-connector-halo" r="8"/><circle class="core-connector-node" r="3.6"/>
+                                            <circle class="core-connector-bead" r="2.6"/>
+                                        </g>
+                                        <g class="core-connector" transform="translate(702 372)" style="--signal-distance:-28px;--signal-delay:.5s">
+                                            <path d="M0 0H-28"/><circle class="core-connector-tip" cx="-28" r="2.6"/>
+                                            <circle class="core-connector-halo core-connector-main" r="10"/><circle class="core-connector-node" r="3.6"/>
+                                            <circle class="core-connector-bead" r="2.6"/>
+                                        </g>
+                                        <g class="core-connector" transform="translate(298 506)" style="--signal-distance:44px;--signal-delay:.75s">
+                                            <path d="M0 0H44"/><circle class="core-connector-tip" cx="44" r="2.6"/>
+                                            <circle class="core-connector-halo" r="8"/><circle class="core-connector-node" r="3.6"/>
+                                            <circle class="core-connector-bead" r="2.6"/>
+                                        </g>
+                                        <g class="core-connector" transform="translate(702 628)" style="--signal-distance:-42px;--signal-delay:1s">
+                                            <path d="M0 0H-42"/><circle class="core-connector-tip" cx="-42" r="2.6"/>
+                                            <circle class="core-connector-halo" r="8"/><circle class="core-connector-node" r="3.6"/>
+                                            <circle class="core-connector-bead" r="2.6"/>
+                                        </g>
                                     </g>
-                                    <g class="integration-route" data-route="data">
-                                        <path d="M178 376V346L254 302 320 340V248"/>
-                                        <path class="integration-pulse" pathLength="1000" d="M178 376V346L254 302 320 340V248"/>
-                                        <circle cx="178" cy="346" r="4"/>
+                                    <g class="project-core-tilt"><g class="project-core-float">
+                                        <g data-plate="4" transform="translate(500 358) scale(1.51)">
+                                            <use href="#core-plate"/>
+                                            <path d="m67 66 2-1m9-5 2-1m9-5 2-1" stroke="#111310" stroke-linecap="round" stroke-width="3"/>
+                                        </g>
+                                        <g data-plate="3" transform="translate(500 343) scale(1.51)">
+                                            <use href="#core-plate"/>
+                                            <path d="m-133 28 90 52m87 0 90-52" stroke="#777466" stroke-width=".9"/>
+                                        </g>
+                                        <g data-plate="2" transform="translate(500 309) scale(1.36)">
+                                            <use href="#core-wall" y="15" fill="url(#core-seam)"/>
+                                            <use href="#core-wall" y="8" fill="url(#core-side)"/>
+                                            <use href="#core-plate"/>
+                                            <path d="m-120 38 3 1.7m7 4 3 1.7m16 9 23 13m129 3 3-1.7m7-4 3-1.7m14-8 16-9" stroke="#101210" stroke-width="4" stroke-linecap="round"/>
+                                            <g class="core-center-mark" transform="matrix(.866 .5 -.866 .5 0 0)" stroke="#e69955">
+                                                <circle r="45"/><circle r="30" stroke-dasharray="3 5"/><circle r="6" fill="#e69955"/>
+                                            </g>
+                                        </g>
+                                        <g data-plate="1" transform="translate(500 303) scale(.91)">
+                                            <use href="#core-plate"/>
+                                        </g>
+                                        <g data-plate="0" transform="translate(500 297) scale(.91)">
+                                            <use href="#core-plate"/>
+                                            <rect x="-77" y="-77" width="154" height="154" rx="14" transform="matrix(.866 .5 -.866 .5 0 0)" fill="#33342e" stroke="#69685b"/>
+                                            <text transform="scale(1 .62)" y="16" text-anchor="middle" fill="#ece9df" font-size="54">.NET</text>
+                                        </g>
+                                    </g></g>
+                                    <g class="project-core-orbits" clip-path="url(#core-orbit-front)">
+                                        <use href="#core-orbit-inner"/>
+                                        <use href="#core-orbit-outer"/>
                                     </g>
-                                    <g class="integration-core">
-                                        <path d="M210 274 320 210 430 274V292L320 356 210 292Z" fill="#151716" stroke="#4d4d41"/>
-                                        <path d="m210 274 110 64 110-64M320 338v18" stroke="#696556"/>
-                                        <path d="M210 238 320 174 430 238V256L320 320 210 256Z" fill="#1d201c" stroke="#70624e"/>
-                                        <path d="m210 238 110 64 110-64M320 302v18" stroke="#ad8157"/>
-                                        <path d="M210 202 320 138 430 202V220L320 284 210 220Z" fill="#22241f" stroke="url(#integration-edge)" stroke-width="1.5"/>
-                                        <path d="m210 202 110 64 110-64-110-64Z" fill="url(#integration-metal)" stroke="url(#integration-edge)" stroke-width="1.5"/>
-                                        <path d="M320 266v18M226 228v5m8-1v5m8-1v5m8-1v5m8-1v5" stroke="#e69955" stroke-width="2"/>
-                                        <path d="m246 202 74-43 74 43-74 43Z" stroke="#e69955" stroke-opacity=".25"/>
-                                        <text x="320" y="208" text-anchor="middle" fill="#f4e7d5" font-size="32" font-weight="500">.NET</text>
-                                    </g>
-                                    <path d="M320 108V80m-5 5 5-5 5 5" stroke="#bbbaa6"/>
                                 </svg>
-                                <div class="integration-nodes" role="group" aria-label="Explorar tecnologías de integración">
-                                    <button class="integration-node integration-node--salesforce" type="button" data-system="salesforce" aria-pressed="true" aria-controls="integration-detail" disabled><img src="assets/imgs/skills/salesforce.svg" width="35" height="28" alt=""><span>Salesforce</span><span class="integration-node-type">CRM</span></button>
-                                    <button class="integration-node integration-node--sap" type="button" data-system="sap" aria-pressed="false" aria-controls="integration-detail" disabled><img src="assets/imgs/skills/SAP.svg" width="42" height="24" alt=""><span>SAP Business One</span><span class="integration-node-type">ERP</span></button>
-                                    <button class="integration-node integration-node--data" type="button" data-system="data" aria-pressed="false" aria-controls="integration-detail" disabled><img src="assets/imgs/skills/sql-server.svg" width="28" height="28" alt=""><span>SQL Server</span><span class="integration-node-type">Datos</span></button>
-                                </div>
+                                <button class="project-core-toggle" type="button" aria-expanded="false" aria-controls="core-projects" hidden>
+                                    <span class="project-core-hint">
+                                        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 2.5 11 4.5-5 1.5L7 13.5Z"/></svg>
+                                        <span class="core-hint-hover">Pasa el cursor para ver mi experiencia en acción</span>
+                                        <span class="core-hint-open">Ver mi experiencia en acción</span>
+                                    </span>
+                                </button>
                             </div>
-                            <figcaption>
-                                <p class="integration-hint">Explora las conexiones</p>
-                                <div id="integration-detail" class="integration-detail" aria-live="polite" aria-atomic="true">
-                                    <h3>Del CRM a la operación.</h3>
-                                    <p>Salesforce y SAP Business One conectados mediante una API REST en .NET 8 para automatizar pedidos y consultas comerciales.</p>
-                                    <a href="assets/projects/apiSalesforceSap.html" data-umami-event="project_open" data-umami-event-project="apiSalesforceSap">Explorar la integración <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-                                </div>
-                            </figcaption>
-                        </figure>
-                        <div class="engineering-signature">
-                            <div class="engineering-person">
-                                <img src="assets/imgs/header/0.jpg" alt="Fernando Torres" width="800" height="981" decoding="async">
-                                <div><p>Fernando Torres</p><span>+10 años construyendo software empresarial</span></div>
-                            </div>
-                            <span class="engineering-availability"><span aria-hidden="true"></span>Abierto a oportunidades</span>
-                            <a class="engineering-scroll" href="#portfolio" data-scroll-nav="1">Conoce mi trabajo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
-                        </div>
+                            <ul id="core-projects" class="project-core-cards">
+                                <li style="--card-y:16.67%"><a href="assets/projects/apiSalesforceSap.html" data-umami-event="project_open" data-umami-event-project="apiSalesforceSap"><strong>Salesforce–SAP</strong><span>.NET 8 · Pedidos automatizados</span></a></li>
+                                <li style="--card-y:31.19%"><a href="assets/projects/distribuidores.html" data-umami-event="project_open" data-umami-event-project="distribuidores"><strong>Distribuidores</strong><span>Portal B2B · Integración SAP</span></a></li>
+                                <li style="--card-y:44.29%"><a href="assets/projects/proveedores.html" data-umami-event="project_open" data-umami-event-project="proveedores"><strong>Proveedores</strong><span>Validación fiscal · CFDI y SAP</span></a></li>
+                                <li style="--card-y:60.24%"><a href="assets/projects/viaticos.html" data-umami-event="project_open" data-umami-event-project="viaticos"><strong>Viáticos</strong><span>Gastos y aprobaciones · SAP</span></a></li>
+                                <li style="--card-y:74.76%"><a href="assets/projects/trading.html" data-umami-event="project_open" data-umami-event-project="trading"><strong>Trading Book</strong><span>.NET 8 · Análisis de operaciones</span></a></li>
+                            </ul>
+                            <button class="project-core-motion" type="button" hidden>Pausar animación</button>
+                        </section>
                     </div>
 
                     <!-- ==================== End about ==================== -->
@@ -954,7 +1008,7 @@
 
     <!-- custom scripts -->
     <script src="assets/js/scripts.js?v=20261019-hero-title-loop-5s"></script>
-    <script src="assets/js/engineering.js?v=20261113"></script>
+    <script src="assets/js/engineering.js?v=20261208-role-handwriting"></script>
 
     <script>
         (function () {
