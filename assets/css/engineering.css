@@ -25,7 +25,13 @@
 .engineering-home .navbar .navbar-nav { margin-inline: auto; }
 .engineering-home .navbar .navbar-nav .nav-link { font-size: 13px; padding-inline: 12px; margin: 0; border: 0; }
 .engineering-home .navbar .navbar-nav .nav-link.active { color: #e69955; }
-.engineering-home .navbar .butn { background: transparent; color: var(--engineering-paper); border: 1px solid #626357; border-radius: 6px; transform: none; }
+.engineering-home .navbar .butn {
+    border: 1px solid #626357;
+    border-radius: 6px;
+    line-height: var(--leading-heading-sm);
+    transform: none;
+}
+
 .engineering-home .navbar.nav-scroll { padding-block: 12px; }
 .engineering-home .navbar.nav-scroll .container-xxl { max-width: 1440px; padding-inline: 24px; }
 
@@ -80,38 +86,41 @@
 .hero-name-stop { color: #e69955; }
 .engineering-home #home .hero-role { margin-top: 20px; color: var(--engineering-muted); }
 .hero-role strong { color: #e69955; }
-.engineering-home #home .hero-role strong.hero-title-handwriting {
+.hero-role-accent {
     position: relative;
+    isolation: isolate;
     display: inline-block;
     max-inline-size: 100%;
     overflow-wrap: anywhere;
 }
-.hero-role .hero-title-handwriting svg {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    overflow: visible;
-    pointer-events: none;
-    font: inherit;
-    letter-spacing: inherit;
-}
+.hero-role-accent > span { display: inline-block; max-inline-size: 100%; }
 @media (prefers-reduced-motion: no-preference) {
-    .hero-role .hero-title-handwriting.is-playing .hero-role-label { opacity: 0; }
-    .hero-role .hero-title-handwriting.is-playing .hero-title-glyph {
-        fill: currentColor;
-        stroke: currentColor;
-        stroke-width: .7;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-        stroke-dasharray: 160;
-        animation: role-letter-draw 480ms var(--engineering-ease) var(--draw-delay) both,
-            hero-title-fill 340ms var(--engineering-ease) 1400ms both;
+    .hero-role-accent > span {
+        animation: hero-role-word 900ms cubic-bezier(.2, .7, .2, 1) 140ms backwards;
+    }
+    .hero-role-accent > span:nth-child(2) { animation-delay: 220ms; }
+    .hero-role-accent > span:nth-child(3) { animation-delay: 300ms; }
+    .hero-role-accent::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        inset-inline: -.04em;
+        bottom: .27em;
+        height: .3em;
+        border-radius: .08em;
+        background: rgba(230, 153, 85, .32);
+        transform-origin: left center;
+        animation: hero-role-marker 5s cubic-bezier(.5, 0, .2, 1) 1.2s infinite backwards;
     }
 }
-@keyframes role-letter-draw {
-    from { stroke-dashoffset: 160; stroke-opacity: 0; }
-    to { stroke-dashoffset: 0; stroke-opacity: 1; }
+@keyframes hero-role-word {
+    from { opacity: 0; transform: translateY(28px); filter: blur(10px); }
+}
+@keyframes hero-role-marker {
+    /* Keep the original 1.8s sweep and fade, then wait for the next cycle. */
+    0% { transform: scaleX(0); opacity: 1; }
+    10.08%, 27.36% { transform: scaleX(1); opacity: 1; }
+    36%, 100% { transform: scaleX(1); opacity: 0; }
 }
 .engineering-home #home .hero-lead { margin-top: 24px; color: var(--engineering-muted); }
 .engineering-home #home .hero-actions { gap: 12px; margin-top: 32px; align-items: center; }
@@ -250,7 +259,6 @@
 
 @media (prefers-reduced-motion: no-preference) {
     .engineering-home #home .hero-name { animation: core-rise 700ms var(--engineering-ease) 80ms backwards; }
-    .engineering-home #home .hero-role { animation: core-rise 700ms var(--engineering-ease) 140ms backwards; }
     .engineering-home #home .hero-lead { animation: core-rise 700ms var(--engineering-ease) 200ms backwards; }
     .engineering-home #home .hero-actions { animation: core-rise 700ms var(--engineering-ease) 260ms backwards; }
     .engineering-home #home .engineering-signature { animation: core-rise 700ms var(--engineering-ease) 320ms backwards; }

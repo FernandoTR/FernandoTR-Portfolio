@@ -228,46 +228,6 @@
     toggle.hidden = false;
     update();
 
-    // A one-time decorative trace; the real text remains available to assistive technology.
-    const roleTitle = hero.querySelector('.hero-role .hero-title-handwriting');
-    if (roleTitle) {
-        const finishHandwriting = () => {
-            roleTitle.classList.remove('is-playing');
-            roleTitle.querySelector('svg')?.remove();
-            window.removeEventListener('resize', finishHandwriting);
-        };
-        reduced.addEventListener('change', finishHandwriting);
-        (document.fonts?.ready || Promise.resolve()).then(() => {
-            if (reduced.matches || connection?.saveData) return;
-            const label = roleTitle.querySelector('.hero-role-label');
-            const range = document.createRange();
-            range.selectNodeContents(label);
-            if (range.getClientRects().length !== 1) return;
-            const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-            svg.setAttribute('aria-hidden', 'true');
-            svg.setAttribute('focusable', 'false');
-            const labelBounds = label.getBoundingClientRect();
-            Array.from(label.textContent).forEach((letter, index) => {
-                range.setStart(label.firstChild, index);
-                range.setEnd(label.firstChild, index + 1);
-                const glyph = document.createElementNS(svg.namespaceURI, 'text');
-                glyph.setAttribute('x', range.getBoundingClientRect().left - labelBounds.left);
-                glyph.setAttribute('y', '50%');
-                glyph.setAttribute('dominant-baseline', 'central');
-                glyph.setAttribute('class', 'hero-title-glyph');
-                glyph.style.setProperty('--draw-delay', `${index * 70}ms`);
-                glyph.textContent = letter;
-                svg.append(glyph);
-            });
-            svg.lastElementChild.addEventListener('animationend', event => {
-                if (event.animationName === 'hero-title-fill') finishHandwriting();
-            });
-            roleTitle.append(svg);
-            roleTitle.classList.add('is-playing');
-            window.addEventListener('resize', finishHandwriting);
-        });
-    }
-
     document.querySelectorAll('.navbar a[href^="#"]').forEach(link => {
         link.addEventListener('click', () => {
             if (window.innerWidth < 992) {
