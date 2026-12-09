@@ -145,6 +145,8 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
 .education-card .experience-card__heading h4,
 .certification-card .experience-card__heading h4 { font-size: var(--text-heading-sm); font-weight: 500; line-height: var(--leading-heading-sm); overflow-wrap: anywhere; text-wrap: balance; }
 .resume .experience-card .company { font-size: var(--text-body); font-weight: 500; line-height: var(--leading-body); overflow-wrap: anywhere; }
+#certifications-title { overflow-wrap: anywhere; }
+.resume .certification-card .company { font-weight: 400; opacity: 1; }
 .experience-card .project-impact-list li,
 .experience-projects-summary,
 #skills .skills-heading p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-body-sm); letter-spacing: var(--tracking-body); }
@@ -160,7 +162,7 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
     font-variant-numeric: tabular-nums;
     overflow-wrap: anywhere;
 }
-.certification-card__link-label { font-family: var(--font-inter-gs-inter-2020-11); font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-small); }
+.certification-card__link-label { font-family: var(--font-inter-gs-inter-2020-11); font-size: var(--text-body-sm); line-height: var(--leading-body); letter-spacing: var(--tracking-small); }
 #skills .skills-category h3 { font-size: var(--text-heading-sm); line-height: var(--leading-heading-sm); text-wrap: balance; }
 #skills .skills-category > p { font-size: var(--text-body); line-height: var(--leading-body); letter-spacing: var(--tracking-body); text-wrap: pretty; }
 #skills .skills-technologies li, #skills .skills-proof-link { font-family: var(--font-inter-gs-inter-2020-11); font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-small); }
