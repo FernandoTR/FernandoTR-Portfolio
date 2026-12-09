@@ -151,7 +151,7 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
 .experience-projects-summary,
 #skills .skills-heading p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-body-sm); letter-spacing: var(--tracking-body); }
 .experience-card .project-impact-list li,
-.experience-projects-summary { max-inline-size: 68ch; overflow-wrap: anywhere; text-wrap: pretty; }
+.experience-projects-summary { overflow-wrap: anywhere; text-wrap: pretty; }
 .resume .experience-card .date-resume {
     display: inline-grid;
     grid-template-columns: auto minmax(0, 1fr);
