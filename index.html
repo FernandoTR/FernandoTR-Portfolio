@@ -44,9 +44,9 @@
 
     <!-- Core Style Css -->
     <link rel="stylesheet" href="assets/css/style.css?v=20261113-typography">
-    <link rel="stylesheet" href="assets/css/engineering.css?v=20261209-contact-style">
+    <link rel="stylesheet" href="assets/css/engineering.css?v=20261209-project-spacing">
     <link rel="stylesheet" href="assets/css/contact.css?v=20261208-chat">
-    <link rel="stylesheet" href="assets/css/typography.css?v=20261209-typeset">
+    <link rel="stylesheet" href="assets/css/typography.css?v=20261209-certifications">
 
     <!-- Datos estructurados JSON-LD -->
     <script type="application/ld+json">
@@ -199,8 +199,47 @@
                         </div>
                         <div class="hero-copy">
                             <div class="cont">
-                                <h1 class="hero-name">Fernando <span>Torres<span class="hero-name-stop" aria-hidden="true">.</span></span></h1>
-                                <p class="hero-role">Desarrollador <strong class="main-color engineering-title hero-role-accent"><span>Full</span> <span>Stack</span> <span>.NET</span></strong></p>
+                                <p class="hero-greeting">Hola soy Fernando Torres</p>
+                                <h1 class="hero-role" aria-label="Desarrollador Full Stack .NET">
+                                    <span class="hero-role-motion" aria-hidden="true">
+                                        <span class="hero-role-word">
+                                            <span style="--letter-index: 0"><span>D</span></span>
+                                            <span style="--letter-index: 1"><span>e</span></span>
+                                            <span style="--letter-index: 2"><span>s</span></span>
+                                            <span style="--letter-index: 3"><span>a</span></span>
+                                            <span style="--letter-index: 4"><span>r</span></span>
+                                            <span style="--letter-index: 5"><span>r</span></span>
+                                            <span style="--letter-index: 6"><span>o</span></span>
+                                            <span style="--letter-index: 7"><span>l</span></span>
+                                            <span style="--letter-index: 8"><span>l</span></span>
+                                            <span style="--letter-index: 9"><span>a</span></span>
+                                            <span style="--letter-index: 10"><span>d</span></span>
+                                            <span style="--letter-index: 11"><span>o</span></span>
+                                            <span style="--letter-index: 12"><span>r</span></span>
+                                        </span>
+                                    </span>
+                                    <span class="hero-role-motion hero-role-accent" aria-hidden="true">
+                                        <span class="hero-role-word">
+                                            <span style="--letter-index: 0"><span>F</span></span>
+                                            <span style="--letter-index: 1"><span>u</span></span>
+                                            <span style="--letter-index: 2"><span>l</span></span>
+                                            <span style="--letter-index: 3"><span>l</span></span>
+                                        </span>
+                                        <span class="hero-role-word">
+                                            <span style="--letter-index: 4"><span>S</span></span>
+                                            <span style="--letter-index: 5"><span>t</span></span>
+                                            <span style="--letter-index: 6"><span>a</span></span>
+                                            <span style="--letter-index: 7"><span>c</span></span>
+                                            <span style="--letter-index: 8"><span>k</span></span>
+                                        </span>
+                                        <span class="hero-role-word">
+                                            <span style="--letter-index: 9"><span>.</span></span>
+                                            <span style="--letter-index: 10"><span>N</span></span>
+                                            <span style="--letter-index: 11"><span>E</span></span>
+                                            <span style="--letter-index: 12"><span>T</span></span>
+                                        </span>
+                                    </span>
+                                </h1>
                                 <p class="hero-lead">Desarrollo e integro sistemas empresariales con .NET para automatizar procesos y mejorar la calidad de los datos.</p>
                             </div>
                             <div class="hero-actions">
@@ -345,13 +384,47 @@
 
                     <!-- ==================== End about ==================== -->
 
+                </div>
+            </div>
+        </section>
+
+        <section class="stack-marquee" aria-label="Stack habitual" data-stack-marquee>
+            <div class="stack-marquee__head">
+                <a class="stack-marquee__cue" href="#portfolio" data-scroll-nav="1" aria-label="Desliza a proyectos destacados">
+                    Desliza
+                    <span class="stack-marquee__cue-line" aria-hidden="true"></span>
+                </a>
+            </div>
+            <div class="stack-marquee__viewport">
+                <div class="stack-marquee__track">
+                    <ul class="stack-marquee__list" role="list">
+                        <li>C#</li>
+                        <li>.NET</li>
+                        <li>ASP.NET Core</li>
+                        <li>SQL Server</li>
+                        <li>Entity Framework Core</li>
+                        <li>Angular</li>
+                        <li>TypeScript</li>
+                        <li>SAP Business One</li>
+                        <li>Salesforce</li>
+                        <li>APIs REST</li>
+                        <li>Azure DevOps</li>
+                        <li>GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="box container-xxl">
+            <div class="row">
+                <div class="col-12">
                     <!-- ==================== Start Portfolio ==================== -->
 
-                    <div class="portfolio-section section-padding pt-0" data-scroll-index="1" id="portfolio">
+                    <div class="portfolio-section section-padding" data-scroll-index="1" id="portfolio">
                         <div class="sec-head bord-thin-bottom pb-20 mb-80">
                             <div class="row">
                                 <div class="col-md-10">
-                                    <h2 class="sub-title fz-28">Proyectos destacados</h2>
+                                    <h2 class="sub-title fz-28">Proyectos <em class="main-color">destacados</em></h2>
                                     <p class="fz-16 mt-15 text-300 portfolio-subtitle" >
                                         Aplicaciones Full Stack .NET e integraciones con SAP y Salesforce. Explora el reto, mi aportación y la solución técnica en cada caso.
                                     </p>
@@ -540,7 +613,7 @@
 
                     <div class="resume section-padding pt-0" data-scroll-index="2" id="resume">
                         <div class="sec-head bord-thin-bottom pb-20 mb-60">
-                            <h2 class="sub-title fz-28">Experiencia Profesional</h2>
+                            <h2 class="sub-title fz-28">Experiencia <em class="main-color">Profesional</em></h2>
                         </div>
 
 
@@ -622,7 +695,7 @@
                         <div class="resume-education-grid mt-60">
                             <section class="resume-education-column">
                                 <div class="sec-head bord-thin-bottom pb-20 mb-60">
-                                    <h3 class="sub-title fz-28">Formación técnica</h3>
+                                    <h3 class="sub-title fz-28">Formación <em class="main-color">técnica</em></h3>
                                 </div>
 
                                 <article class="experience-card education-card">
@@ -647,9 +720,9 @@
 
 
                             </section>
-                            <section class="resume-education-column">
+                            <section class="resume-education-column" aria-labelledby="certifications-title">
                                 <div class="sec-head bord-thin-bottom pb-20 mb-60">
-                                    <h3 class="sub-title fz-28">Certificaciones</h3>
+                                    <h3 class="sub-title fz-28" id="certifications-title">Cursos y <em class="main-color">certificaciones</em></h3>
                                 </div>
 
                                 <a href="https://www.coursera.org/account/accomplishments/professional-cert/ZVFOY8NBXKO5" target="_blank" rel="noopener noreferrer" aria-label="Ver credencial en Coursera: Microsoft Full-Stack Developer" class="experience-card certification-card">
@@ -707,7 +780,7 @@
 
                     <section class="skills" data-scroll-index="3" id="skills" aria-labelledby="skills-title">
                         <div class="skills-heading">
-                            <h2 class="sub-title fz-28" id="skills-title">Stack &amp; Capacidades Técnicas</h2>
+                            <h2 class="sub-title fz-28" id="skills-title">Stack &amp; <em class="main-color">Capacidades</em> Técnicas</h2>
                             <p class="fz-16 mt-15 text-300 portfolio-subtitle">Desarrollo de aplicaciones, APIs, manejo de datos e integración entre plataformas.</p>
                         </div>
 
@@ -792,7 +865,7 @@
                     <section class="contact section-padding" data-scroll-index="4" id="contact" aria-labelledby="contact-title">
                         <div class="container">
                             <div class="contact-layout">
-                                <h2 id="contact-title">¿Qué tienes en mente?</h2>
+                                <h2 id="contact-title">¿Qué tienes en <em class="main-color">mente</em>?</h2>
                                 <form id="contact-form" class="contact-form contact-chat" action="https://api.web3forms.com/submit" method="POST" aria-labelledby="contact-title">
                                     <!-- Web3Forms and honeypot contracts -->
                                     <input type="hidden" name="access_key" value="869e45ea-dd24-4b46-a7b1-8e7479b801a7">
@@ -947,7 +1020,7 @@
 
     <!-- custom scripts -->
     <script src="assets/js/scripts.js?v=20261019-hero-title-loop-5s"></script>
-    <script src="assets/js/engineering.js?v=20261209-role-reveal"></script>
+    <script src="assets/js/engineering.js?v=20261209-stack-cue-only"></script>
     <script src="assets/js/hairline-kernel.js"></script>
     <script src="assets/js/skills-relay-host.js?v=20261208-stack-tour"></script>
     <script type="module" src="assets/js/skills-relay.js?v=20261208-stack-tour"></script>
