@@ -237,3 +237,104 @@
         });
     });
 })();
+
+(function () {
+    'use strict';
+
+    const marquee = document.querySelector('[data-stack-marquee]');
+    if (!marquee || !('ResizeObserver' in window)) return;
+
+    const viewport = marquee.querySelector('.stack-marquee__viewport');
+    const track = marquee.querySelector('.stack-marquee__track');
+    const list = track.firstElementChild;
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const pixelsPerSecond = 55;
+    let inView = !('IntersectionObserver' in window);
+    let hovered = false;
+    let distance = 0;
+    let offset = 0;
+    let speed = 0;
+    let frame = 0;
+    let lastTime = 0;
+
+    function render() {
+        track.style.transform = `translate3d(${-offset}px, 0, 0)`;
+    }
+
+    function tick(time) {
+        const elapsed = Math.min((time - (lastTime || time)) / 1000, .05);
+        const target = hovered ? 0 : pixelsPerSecond;
+        lastTime = time;
+        speed += (target - speed) * (1 - Math.exp(-elapsed / .25));
+        offset = (offset + speed * elapsed) % distance;
+        render();
+
+        if (hovered && speed < .1) {
+            frame = lastTime = speed = 0;
+        } else {
+            frame = requestAnimationFrame(tick);
+        }
+    }
+
+    function syncMotion() {
+        const running = !reducedMotion.matches && inView && !document.hidden && distance > 0;
+        marquee.classList.toggle('is-running', running);
+        if (!running) {
+            cancelAnimationFrame(frame);
+            frame = lastTime = speed = 0;
+        } else if (!frame && !hovered) {
+            frame = requestAnimationFrame(tick);
+        }
+    }
+
+    function measure() {
+        if (reducedMotion.matches) return;
+        distance = list.getBoundingClientRect().width;
+        if (!distance) {
+            syncMotion();
+            return;
+        }
+
+        // Include enough copies to fill the viewport even at the end of a loop.
+        const count = Math.ceil(viewport.clientWidth / distance) + 1;
+        while (track.childElementCount < count) {
+            const copy = list.cloneNode(true);
+            copy.setAttribute('aria-hidden', 'true');
+            track.append(copy);
+        }
+        while (track.childElementCount > count) track.lastElementChild.remove();
+        offset %= distance;
+        render();
+        syncMotion();
+    }
+
+    function applyPreference() {
+        const reduced = reducedMotion.matches;
+        marquee.classList.toggle('is-animated', !reduced);
+        if (reduced) track.style.removeProperty('transform');
+        measure();
+        syncMotion();
+    }
+
+    viewport.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') hovered = true;
+    });
+    viewport.addEventListener('pointerleave', event => {
+        if (event.pointerType !== 'mouse') return;
+        hovered = false;
+        syncMotion();
+    });
+    reducedMotion.addEventListener('change', applyPreference);
+    document.addEventListener('visibilitychange', syncMotion);
+
+    const resizeObserver = new ResizeObserver(measure);
+    resizeObserver.observe(viewport);
+    resizeObserver.observe(list);
+    if ('IntersectionObserver' in window) {
+        new IntersectionObserver(([entry]) => {
+            inView = entry.isIntersecting;
+            syncMotion();
+        }).observe(marquee);
+    }
+    applyPreference();
+})();
