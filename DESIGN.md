@@ -255,14 +255,15 @@ Home-specific styles live in `assets/css/engineering.css`, scoped through `.engi
 
 The diagram has one highlighted data path, subtle pointer-responsive perspective, and an explicit pause control. Its animation pauses outside the viewport and in hidden tabs. Reduced-motion and data-saving preferences receive the static composition; buttons and case-study links remain usable. Without JavaScript, the diagram and its initial case-study description remain visible. Touch uses direct selection rather than hover. Native buttons provide keyboard selection and pressed states, and a polite live region announces the selected explanation. The hero title separately reuses the original handwriting initializer in `assets/js/scripts.js`.
 
-## Contact: Carta viva
+## Contact: Conversación directa
 
-The contact section uses correspondence as its visual metaphor: an editorial invitation on charcoal beside a single sheet of warm stationery. Its local stylesheet is `assets/css/contact.css`, scoped to `#contact`. Keep the factual invitation, response-time copy, LinkedIn destination, and Web3Forms/hCaptcha field contracts intact.
+One centered column pairs “¿Qué tienes en mente?” with a compact personal message composer inspired by Kokonut UI's v0 AI Chat. LinkedIn is the alternate contact channel below the suggestions. Local styles live in `assets/css/contact.css`, scoped to `#contact`.
 
-- **Paper and ink:** reuse `#ece9df` as the form surface; `#252820` is the text and button ink, `#5d6055` the secondary text, `#676a60` the placeholder, and `#8a8c7d` the field rule. Amber remains the emphasis on the dark canvas; its darker counterpart `#82501e` provides readable focus treatment on paper. Errors use `#a23125`; confirmed success uses `#32633b`.
-- **Typography and shape:** the shared Vela Sans stack for the fluid editorial heading and 16px inputs/prose, Inter for 12px labels and metadata and the 15px send control. Response notes use the 14px small-body role. Decorative envelope lettering uses the 12px caption token and stays hidden from assistive technology. Stationery corners are 4px; the send button is 3px. A neutral, offset shadow distinguishes the sheet from the canvas.
-- **Interaction:** the CSS/SVG envelope lifts its letter while writing, folds during the actual request, and departs only after a successful HTTP response with Web3Forms confirmation. Errors preserve the draft. Motion is finite, disabled by reduced-motion preferences, and simplified to the send-button envelope at widths below 992px. No animation runtime is added.
-- **Responsive form:** single-column fields on small screens, 16px input text, visible keyboard focus, and compact hCaptcha on narrow or touch devices. Inline errors and the live status region are authoritative; the existing toast remains a secondary confirmation. Without JavaScript, the page shows the contact information and a note directing visitors to LinkedIn or enabling JavaScript for hCaptcha.
+- **Surface:** charcoal `#191919`, a fine neutral border, a square send arrow and compact suggestion pills. Amber marks keyboard focus.
+- **Typography:** shared Vela Sans heading and message text; a dashed, non-interactive reply note sits in the toolbar and the arrow has an accessible action label.
+- **Data contract:** collect only `message`, as explicitly requested by the owner; no name or email fields, synthetic identity, or mandatory contact details. A persistent note invites visitors to include a reply channel in their message. Preserve the Web3Forms key, honeypot, hCaptcha response, submit ID, inline errors, status region, and secondary toast.
+- **Interaction:** suggestion chips fill an empty composer or replace an untouched suggestion, preserving edited drafts. Security verification is visible before submission. Errors preserve the message; only confirmed Web3Forms success reveals a plain-text receipt and resets the draft.
+- **Responsive and motion:** the composer stays in one column, suggestions wrap, and the textarea grows with the message up to its height limit, with no manual resizing. Reduced motion disables transitions. Without JavaScript, suggestions stay hidden and LinkedIn remains available.
 
 ## TradingBook: Arquitectura viva
 

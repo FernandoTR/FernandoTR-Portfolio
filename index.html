@@ -44,9 +44,9 @@
 
     <!-- Core Style Css -->
     <link rel="stylesheet" href="assets/css/style.css?v=20261113-typography">
-    <link rel="stylesheet" href="assets/css/engineering.css?v=20261208-role-handwriting">
-    <link rel="stylesheet" href="assets/css/contact.css?v=20261113-typography">
-    <link rel="stylesheet" href="assets/css/typography.css?v=20261208-core">
+    <link rel="stylesheet" href="assets/css/engineering.css?v=20261209-typeset">
+    <link rel="stylesheet" href="assets/css/contact.css?v=20261208-chat">
+    <link rel="stylesheet" href="assets/css/typography.css?v=20261209-typeset">
 
     <!-- Datos estructurados JSON-LD -->
     <script type="application/ld+json">
@@ -705,7 +705,7 @@
 
                     <!-- ==================== Start Skills ==================== -->
 
-                    <section class="skills section-padding pt-0" data-scroll-index="3" id="skills" aria-labelledby="skills-title">
+                    <section class="skills" data-scroll-index="3" id="skills" aria-labelledby="skills-title">
                         <div class="skills-heading">
                             <h2 class="sub-title fz-28" id="skills-title">Stack &amp; Capacidades Técnicas</h2>
                             <p class="fz-16 mt-15 text-300 portfolio-subtitle">Desarrollo de aplicaciones, APIs, manejo de datos e integración entre plataformas.</p>
@@ -789,106 +789,53 @@
 
                     <!-- ==================== Start Contact ==================== -->
 
-                    <section class="contact contact-letter section-padding" data-scroll-index="4" id="contact" aria-labelledby="contact-title" data-letter-state="idle">
+                    <section class="contact section-padding" data-scroll-index="4" id="contact" aria-labelledby="contact-title">
                         <div class="container">
                             <div class="contact-layout">
-                                <div class="contact-intro">
-                                    <div class="sec-head">
-                                        <h2 class="contact-title" id="contact-title">
-                                            Estoy abierto a
-                                            <span class="main-color">nuevas oportunidades</span>
-                                        </h2>
-                                        <p class="contact-description">
-                                            ¿Tienes una vacante en mente? Cuéntame el puesto, la empresa y qué reto busca resolver el equipo; así podremos hablar de cómo puedo aportar.
-                                        </p>
-                                    </div>
-                                    <div class="letter-scene" aria-hidden="true">
-                                        <div class="letter-envelope">
-                                            <svg class="letter-envelope-back" viewBox="0 0 260 180" fill="none">
-                                                <path d="M1 72 130 1 259 72v106H1Z" fill="#242621" stroke="#777568"/>
-                                                <path d="m1 72 129 81L259 72" stroke="#777568"/>
-                                            </svg>
-                                            <div class="letter-sheet">
-                                                <span class="letter-sheet-to">Para Fernando</span>
-                                                <span class="letter-sheet-line"></span>
-                                                <span class="letter-sheet-line"></span>
-                                                <span class="letter-sheet-line"></span>
-                                                <span class="letter-sheet-signature" data-letter-sender>Tu próximo mensaje</span>
-                                            </div>
-                                            <svg class="letter-envelope-front" viewBox="0 0 260 110" fill="none">
-                                                <path d="M1 1 130 71 259 1v108H1Z" fill="#30322b" stroke="#8a8573"/>
-                                                <path d="m1 109 92-63m166 63-92-63" stroke="#777568"/>
-                                            </svg>
-                                            <svg class="letter-envelope-flap" viewBox="0 0 260 80" fill="none">
-                                                <path d="M1 1h258L130 78Z" fill="#3c3e33" stroke="#a3997c"/>
-                                            </svg>
-                                        </div>
-                                        <div class="letter-delivered">
-                                            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="21" stroke="currentColor"/><path d="m15 24 6 6 13-13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                            <span>Gracias por escribir.</span>
-                                        </div>
-                                    </div>
-                                    <p class="contact-note contact-alternative">
-                                        También puedes<br>
-                                        <a class="contact-link" href="https://www.linkedin.com/in/fernandotorresrivera" target="_blank" rel="noopener noreferrer">
-                                            escribirme por LinkedIn
-                                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                                        </a>
-                                    </p>
-                                </div>
-
-                                <form id="contact-form" class="contact-form contact-stationery" action="https://api.web3forms.com/submit" method="POST">
+                                <h2 id="contact-title">¿Qué tienes en mente?</h2>
+                                <form id="contact-form" class="contact-form contact-chat" action="https://api.web3forms.com/submit" method="POST" aria-labelledby="contact-title">
                                     <!-- Web3Forms and honeypot contracts -->
                                     <input type="hidden" name="access_key" value="869e45ea-dd24-4b46-a7b1-8e7479b801a7">
-                                    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                                    <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display: none;">
 
-                                    <div class="letter-paper">
-                                        <div class="letter-recipient">
-                                            <div>
-                                                <span class="letter-recipient-label">Para</span>
-                                                <p>Fernando Torres</p>
-                                                <span class="letter-recipient-role">Desarrollador Full Stack .NET</span>
-                                            </div>
-                                            <div class="letter-stamp" aria-hidden="true">
-                                                <img src="assets/imgs/logo-light.svg" alt="" width="28" height="28" loading="lazy">
-                                            </div>
-                                        </div>
-                                        <div class="letter-fields">
-                                            <div class="letter-field">
-                                                <label class="contact-label" for="form_name">Nombre</label>
-                                                <input id="form_name" type="text" name="name" placeholder="Tu nombre" autocomplete="name" aria-describedby="error_name" required>
-                                                <small class="field-error" id="error_name"></small>
-                                            </div>
-                                            <div class="letter-field">
-                                                <label class="contact-label" for="form_email">Correo electrónico</label>
-                                                <input id="form_email" type="email" name="email" placeholder="tu@empresa.com" autocomplete="email" aria-describedby="error_email" required>
-                                                <small class="field-error" id="error_email"></small>
-                                            </div>
-                                            <div class="letter-field letter-field--message">
-                                                <label class="contact-label" for="form_message">Mensaje</label>
-                                                <textarea id="form_message" name="message" placeholder="Describe el puesto y el reto que busca resolver el equipo." autocomplete="off" aria-describedby="error_message" required></textarea>
-                                                <small class="field-error" id="error_message"></small>
-                                            </div>
+                                    <div class="chat-receipt" hidden>
+                                        <p class="chat-sent-message"></p>
+                                        <span class="chat-delivery"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 12 4 4L18 6m-5 10 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Mensaje entregado a Fernando</span>
+                                    </div>
+                                    <div class="chat-composer">
+                                        <label class="chat-sr-only" for="form_message">Tu mensaje para Fernando</label>
+                                        <textarea id="form_message" name="message" rows="2" maxlength="5000" placeholder="Escríbele a Fernando…" aria-describedby="chat-reply-note error_message" required></textarea>
+                                        <div class="chat-toolbar">
+                                            <span class="chat-reply-note" id="chat-reply-note">
+                                                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="5" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="m4 6 6 5 6-5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                                Si quieres recibir respuesta por correo, inclúyelo en tu mensaje.
+                                            </span>
+                                            <button type="submit" id="contact-submit-btn" title="Enviar mensaje" aria-describedby="chat-verification-note">
+                                                <span class="text chat-sr-only">Enviar mensaje</span>
+                                                <svg class="chat-send-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                            </button>
                                         </div>
                                     </div>
-
-                                    <div class="letter-dispatch">
-                                        <div class="letter-verification">
-                                            <div class="h-captcha" data-captcha="true" data-theme="light" aria-describedby="error_captcha"></div>
-                                            <small class="field-error" id="error_captcha"></small>
-                                        </div>
-                                        <button type="submit" class="butn btnSendContactSection" id="contact-submit-btn">
-                                            <span class="text">Enviar mensaje</span>
-                                            <svg class="letter-send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                                <path d="M3 8v12h18V8M3 20l6-7m12 7-6-7m-12-5 9 7 9-7"/>
-                                                <path class="letter-send-lid" d="m3 8 9-6 9 6"/>
-                                            </svg>
-                                        </button>
-                                        <p class="contact-note">Respondo normalmente en menos de 24 horas.</p>
-                                        <noscript><p class="contact-note">Activa JavaScript para completar hCaptcha, o escríbeme por LinkedIn.</p></noscript>
-                                        <p id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+                                    <small class="field-error" id="error_message"></small>
+                                    <div class="chat-suggestions" role="group" aria-label="Ideas para empezar tu mensaje" hidden>
+                                        <button type="button" data-chat-prompt="Hola Fernando, tenemos una vacante de desarrollo .NET y me gustaría platicarte sobre el equipo y el puesto. ">Una vacante .NET <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                                        <button type="button" data-chat-prompt="Hola Fernando, me gustaría coordinar una entrevista para conversar sobre tu experiencia. ">Agendar entrevista <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                                        <button type="button" data-chat-prompt="Hola Fernando, me llamó la atención tu portafolio y quisiera hablar contigo sobre ">Solo un hola <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                                     </div>
+                                    <div class="chat-verification">
+                                        <p id="chat-verification-note">Completa la verificación de seguridad antes de enviar.</p>
+                                        <div class="h-captcha" data-captcha="true" data-theme="dark" aria-describedby="error_captcha"></div>
+                                        <small class="field-error" id="error_captcha"></small>
+                                    </div>
+                                    <noscript><p class="contact-note">Activa JavaScript para completar hCaptcha, o escríbeme por LinkedIn.</p></noscript>
+                                    <p id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
                                 </form>
+                                <div class="chat-alternative">
+                                    <a class="contact-link" href="https://www.linkedin.com/in/fernandotorresrivera" target="_blank" rel="noopener noreferrer">
+                                        Escríbeme por LinkedIn
+                                        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </section>
@@ -1000,7 +947,7 @@
 
     <!-- custom scripts -->
     <script src="assets/js/scripts.js?v=20261019-hero-title-loop-5s"></script>
-    <script src="assets/js/engineering.js?v=20261208-role-handwriting"></script>
+    <script src="assets/js/engineering.js?v=20261209-typeset"></script>
     <script src="assets/js/hairline-kernel.js"></script>
     <script src="assets/js/skills-relay-host.js?v=20261208-stack-tour"></script>
     <script type="module" src="assets/js/skills-relay.js?v=20261208-stack-tour"></script>
@@ -1098,21 +1045,19 @@
             const toastMessage = toast.querySelector(".toast-message");
             const formStatus = document.getElementById("form-status");
             const contact = document.getElementById("contact");
-            const letterSender = contact.querySelector("[data-letter-sender]");
             const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+            const suggestions = form.querySelector(".chat-suggestions");
+            const receipt = form.querySelector(".chat-receipt");
+            suggestions.hidden = false;
 
             // Keep native validation as the fallback; use the inline, accessible errors with JS.
             form.noValidate = true;
 
             const fields = {
-                name: document.getElementById("form_name"),
-                email: document.getElementById("form_email"),
                 message: document.getElementById("form_message")
             };
 
             const errors = {
-                name: document.getElementById("error_name"),
-                email: document.getElementById("error_email"),
                 message: document.getElementById("error_message")
             };
 
@@ -1170,25 +1115,6 @@
                 Object.keys(fields).forEach(key => clearError(key));
                 clearCaptchaError();
 
-                if (!fields.name.value.trim()) {
-                    setError("name", "El nombre es obligatorio.");
-                    if (!firstInvalidField) firstInvalidField = fields.name;
-                    valid = false;
-                }
-
-                const emailValue = fields.email.value.trim();
-                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-                if (!emailValue) {
-                    setError("email", "El correo es obligatorio.");
-                    if (!firstInvalidField) firstInvalidField = fields.email;
-                    valid = false;
-                } else if (!emailRegex.test(emailValue)) {
-                    setError("email", "Ingresa un correo válido.");
-                    if (!firstInvalidField) firstInvalidField = fields.email;
-                    valid = false;
-                }
-
                 if (!fields.message.value.trim()) {
                     setError("message", "El mensaje es obligatorio.");
                     if (!firstInvalidField) firstInvalidField = fields.message;
@@ -1203,8 +1129,8 @@
                 }
 
                 if (!valid) {
-                    setFormStatus("Revisa los campos marcados y completa hCaptcha.", "error");
-                    showToast("Corrige los campos marcados", "error");
+                    setFormStatus(firstInvalidField ? "Escribe tu mensaje y completa la verificación de seguridad." : "Completa la verificación de seguridad y vuelve a enviar.", "error");
+                    showToast("Revisa el mensaje y la verificación", "error");
 
                     if (firstInvalidField) {
                         firstInvalidField.scrollIntoView({
@@ -1229,19 +1155,23 @@
                         formStatus.textContent = "";
                     }
                     contact.dataset.letterState = "writing";
-                    letterSender.textContent = fields.name.value.trim() || "Tu próximo mensaje";
-                    if (fields[key].value.trim()) {
-                        clearError(key);
+                    clearError(key);
+                });
+            });
 
-                        if (key === "email") {
-                            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                            if (!emailRegex.test(fields.email.value.trim())) {
-                                setError("email", "Ingresa un correo válido.");
-                            }
-                        }
-                    } else {
-                        clearError(key);
+            let lastSuggestion = "";
+            suggestions.querySelectorAll("[data-chat-prompt]").forEach(button => {
+                button.addEventListener("click", () => {
+                    if (btn.disabled) return;
+                    // Replace an untouched suggestion, but preserve the visitor's edits.
+                    const message = fields.message;
+                    if (!message.value.trim() || message.value === lastSuggestion) {
+                        lastSuggestion = button.dataset.chatPrompt;
+                        message.value = lastSuggestion;
+                        fields.message.dispatchEvent(new Event("input", { bubbles: true }));
                     }
+                    fields.message.focus();
+                    fields.message.setSelectionRange(fields.message.value.length, fields.message.value.length);
                 });
             });
 
@@ -1257,18 +1187,18 @@
                 btn.disabled = true;
                 btnText.textContent = "Enviando mensaje...";
                 Object.values(fields).forEach(field => { field.readOnly = true; });
+                suggestions.querySelectorAll("button").forEach(button => { button.disabled = true; });
 
                 const formData = new FormData(form);
 
-                formData.set("name", fields.name.value.trim());
-                formData.set("email", fields.email.value.trim());
-                formData.set("subject", `[Portafolio] Contacto de ${fields.name.value.trim()}`);
+                formData.set("subject", "[Portafolio] Nuevo mensaje para Fernando");
                 formData.set("message", fields.message.value.trim());
 
                 try {
                     const res = await fetch("https://api.web3forms.com/submit", {
                         method: "POST",
-                        body: formData
+                        body: formData,
+                        signal: AbortSignal.timeout(20000)
                     });
 
                     const data = await res.json();
@@ -1276,8 +1206,10 @@
                     if (res.ok && data.success) {
                         showToast("Mensaje enviado correctamente", "success");
                         setFormStatus("Mensaje enviado correctamente. Gracias por escribir.", "success");
+                        receipt.querySelector(".chat-sent-message").textContent = formData.get("message");
+                        receipt.hidden = false;
                         form.reset();
-                        letterSender.textContent = "Tu próximo mensaje";
+                        lastSuggestion = "";
 
                         Object.keys(fields).forEach(key => clearError(key));
                         clearCaptchaError();
@@ -1297,7 +1229,7 @@
 
                 } catch (err) {
                     showToast("Error de conexión", "error");
-                    setFormStatus("No hay conexión. Revisa tu internet e inténtalo de nuevo.", "error");
+                    setFormStatus("No se pudo confirmar el envío. Tu mensaje sigue aquí; revisa tu conexión e inténtalo de nuevo.", "error");
                     if (window.hcaptcha) hcaptcha.reset();
                     console.error(err);
                 } finally {
@@ -1306,6 +1238,7 @@
                     btnText.textContent = "Enviar mensaje";
                     form.removeAttribute("aria-busy");
                     Object.values(fields).forEach(field => { field.readOnly = false; });
+                    suggestions.querySelectorAll("button").forEach(button => { button.disabled = false; });
                 }
             });
 

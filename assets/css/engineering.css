@@ -83,7 +83,8 @@
 .engineering-home #home .hero-role strong.hero-title-handwriting {
     position: relative;
     display: inline-block;
-    white-space: nowrap;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
 }
 .hero-role .hero-title-handwriting svg {
     position: absolute;

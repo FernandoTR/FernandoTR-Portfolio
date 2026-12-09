@@ -16,7 +16,7 @@
     --text-heading-lg: 2rem;
     --text-display: 5rem;
     --text-control: .9375rem;
-    --text-display-fluid: clamp(var(--text-heading-lg), 5.56vw, var(--text-display));
+    --text-display-fluid: clamp(var(--text-heading-lg), 1rem + 4.45vw, var(--text-display));
 
     --leading-caption: 1.2;
     --leading-body-sm: 1.7;
@@ -76,6 +76,8 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
     font-weight: 500;
     line-height: var(--leading-display);
     letter-spacing: var(--tracking-heading);
+    overflow-wrap: anywhere;
+    text-wrap: balance;
 }
 #contact .contact-title .main-color { font-style: italic; }
 
@@ -130,25 +132,39 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
     font-weight: 500;
     line-height: var(--leading-heading-lg);
     letter-spacing: var(--tracking-heading);
+    text-wrap: balance;
 }
-.engineering-home #portfolio .cont h3 { font-size: var(--text-heading); font-weight: 500; line-height: var(--leading-heading); letter-spacing: 0; }
+.engineering-home #portfolio .cont h3 { font-size: var(--text-heading); font-weight: 500; line-height: var(--leading-heading); letter-spacing: 0; text-wrap: balance; }
 .engineering-home #portfolio .item:first-child h3 { font-size: var(--text-heading-lg); line-height: var(--leading-heading-lg); letter-spacing: var(--tracking-heading); }
 .engineering-home #portfolio .cont p,
 .engineering-home #portfolio .item:first-child .cont p { font-size: var(--text-body) !important; line-height: var(--leading-body-sm); letter-spacing: var(--tracking-body); }
+.engineering-home #portfolio .cont p:not(.tech-badges) { max-inline-size: 65ch; text-wrap: pretty; }
 .engineering-home #portfolio .portfolio-subtitle { font-size: var(--text-body); line-height: var(--leading-body); }
 .engineering-home #portfolio .portfolio-tech-badges span,
 .tech-badges span { font-family: var(--font-inter-gs-inter-2020-11); font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-small); }
 
-.experience-card__heading h3 { font-size: var(--text-heading); font-weight: 500; line-height: var(--leading-heading); letter-spacing: 0; }
+.experience-card__heading h3 { font-size: var(--text-heading); font-weight: 600; line-height: var(--leading-heading); letter-spacing: var(--tracking-heading); overflow-wrap: anywhere; text-wrap: balance; }
 .education-card .experience-card__heading h4,
-.certification-card .experience-card__heading h4 { font-size: var(--text-heading-sm); font-weight: 500; line-height: var(--leading-heading-sm); }
-.resume .experience-card .company,
+.certification-card .experience-card__heading h4 { font-size: var(--text-heading-sm); font-weight: 500; line-height: var(--leading-heading-sm); overflow-wrap: anywhere; text-wrap: balance; }
+.resume .experience-card .company { font-size: var(--text-body); font-weight: 500; line-height: var(--leading-body); overflow-wrap: anywhere; }
 .experience-card .project-impact-list li,
+.experience-projects-summary,
 #skills .skills-heading p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-body-sm); letter-spacing: var(--tracking-body); }
-.resume .experience-card .date-resume { font-size: var(--text-caption); line-height: var(--leading-caption); }
+.experience-card .project-impact-list li,
+.experience-projects-summary { max-inline-size: 68ch; overflow-wrap: anywhere; text-wrap: pretty; }
+.resume .experience-card .date-resume {
+    display: inline-grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    font-size: var(--text-body-sm);
+    line-height: var(--leading-body);
+    letter-spacing: var(--tracking-body);
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
 .certification-card__link-label { font-family: var(--font-inter-gs-inter-2020-11); font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-small); }
-#skills .skills-category h3 { font-size: var(--text-heading-sm); line-height: var(--leading-heading-sm); }
-#skills .skills-category > p { font-size: var(--text-body-sm); line-height: var(--leading-body-sm); letter-spacing: var(--tracking-small); }
+#skills .skills-category h3 { font-size: var(--text-heading-sm); line-height: var(--leading-heading-sm); text-wrap: balance; }
+#skills .skills-category > p { font-size: var(--text-body); line-height: var(--leading-body); letter-spacing: var(--tracking-body); text-wrap: pretty; }
 #skills .skills-technologies li, #skills .skills-proof-link { font-family: var(--font-inter-gs-inter-2020-11); font-size: var(--text-caption); line-height: var(--leading-caption); letter-spacing: var(--tracking-small); }
 .experience-metric, .project-metric, .numb { font-family: var(--font-inter-gs-inter-2020-11); font-variant-numeric: tabular-nums; }
 
@@ -185,27 +201,36 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
 #contact .letter-dispatch .contact-note,
 #contact .form-status { font-size: var(--text-body-sm); line-height: var(--leading-body-sm); letter-spacing: var(--tracking-small); }
 #contact .contact-link { font-size: var(--text-body); line-height: var(--leading-body); }
+#contact #chat-verification-note { font-size: var(--text-body-sm); line-height: var(--leading-body); text-wrap: balance; }
 .toast { font-family: var(--font-sf-pro-display); font-size: var(--text-body); line-height: var(--leading-caption); font-feature-settings: normal; }
 
 /* Case studies share the same hierarchy, including the internal template. */
-.project :is(h2, h5.mb-20),
+.project h2,
 .project-trading .project-trading-architecture h2,
 .project-trading .project-impact-card h2 {
     font-size: var(--text-heading-lg);
     font-weight: 500;
     line-height: var(--leading-heading-lg);
     letter-spacing: var(--tracking-heading);
+    text-wrap: balance;
 }
 .project-trading .project-feature-card h3,
 .project :is(.project-layer h3, .project-result-card h5) { font-size: var(--text-heading); font-weight: 500; line-height: var(--leading-heading); letter-spacing: 0; }
 .project .project-impact-list h3 { font-size: var(--text-heading-sm); font-weight: 500; line-height: var(--leading-heading-sm); letter-spacing: 0; }
-.project .project-hero-copy, .project .project-lead { font-size: var(--text-subheading) !important; line-height: var(--leading-subheading); letter-spacing: 0; }
+.project :is(.project-hero-copy, .project-lead) {
+    max-inline-size: 65ch;
+    font-size: var(--text-subheading) !important;
+    line-height: var(--leading-body);
+    letter-spacing: var(--tracking-body);
+    text-wrap: pretty;
+}
 .project .project-hero-role { font-size: var(--text-body-sm); line-height: var(--leading-body-sm); letter-spacing: var(--tracking-small); }
 .project :is(.project-feature-card p, .project-impact-list p, .project-impact-list > li, .project-layer p, .project-trading-info p, .project-trading-info li, .project-trading-info li > div, .project-viaticos-description-context) {
     font-size: var(--text-body);
     font-weight: 400;
     line-height: var(--leading-body-sm);
     letter-spacing: var(--tracking-body);
+    text-wrap: pretty;
 }
 .project :is(.project-access-note, .project-hero-caption, .project-impact-intro, .endpoint-item p) { font-size: var(--text-body-sm); line-height: var(--leading-body-sm); letter-spacing: var(--tracking-small); }
 .project-trading-architecture .body { font-weight: 400; }

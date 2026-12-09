@@ -234,17 +234,20 @@
         const finishHandwriting = () => {
             roleTitle.classList.remove('is-playing');
             roleTitle.querySelector('svg')?.remove();
+            window.removeEventListener('resize', finishHandwriting);
         };
         reduced.addEventListener('change', finishHandwriting);
         (document.fonts?.ready || Promise.resolve()).then(() => {
             if (reduced.matches || connection?.saveData) return;
             const label = roleTitle.querySelector('.hero-role-label');
+            const range = document.createRange();
+            range.selectNodeContents(label);
+            if (range.getClientRects().length !== 1) return;
             const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
             svg.setAttribute('aria-hidden', 'true');
             svg.setAttribute('focusable', 'false');
             const labelBounds = label.getBoundingClientRect();
             Array.from(label.textContent).forEach((letter, index) => {
-                const range = document.createRange();
                 range.setStart(label.firstChild, index);
                 range.setEnd(label.firstChild, index + 1);
                 const glyph = document.createElementNS(svg.namespaceURI, 'text');
@@ -261,6 +264,7 @@
             });
             roleTitle.append(svg);
             roleTitle.classList.add('is-playing');
+            window.addEventListener('resize', finishHandwriting);
         });
     }
 
