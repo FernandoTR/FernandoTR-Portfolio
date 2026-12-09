@@ -5687,22 +5687,19 @@ img.left {
 #skills .skills-layout.is-pending:not(.is-revealed), #contact .contact-layout.is-pending:not(.is-revealed) { opacity: 0; transform: translateY(28px) rotateX(4deg); filter: blur(8px); }
 #skills .skills-layout.is-revealed, #contact .contact-layout.is-revealed { animation: experience-card-reveal 760ms cubic-bezier(.16, 1, .3, 1) backwards; animation-delay: var(--experience-reveal-delay, 0ms); }
 
-#skills .skills-map { min-width: 0; }
-#skills .skills-map__graphic { display: block; width: min(100%, 470px); height: auto; margin-inline: auto; color: var(--skills-ink); }
-#skills .skills-map__graphic image:not(.skills-map__icon--brand) { filter: brightness(0) invert(1); }
-#skills .skills-map__connections path, #skills .skills-map__pulses use { fill: none; stroke-linecap: round; stroke-linejoin: round; }
-#skills .skills-map__connections path { stroke: rgba(187, 186, 166, .22); stroke-width: 1.5; }
-#skills .skills-map__pulses use { stroke: var(--maincolor); stroke-dasharray: 10 90; stroke-width: 2.5; opacity: 0; }
-#skills .skills-map.is-animating .skills-map__pulses use { animation: skills-data-flow 4s linear var(--pulse-delay) infinite; }
-
-@keyframes skills-data-flow {
-  12% { opacity: .8; }
-  78% { opacity: .8; }
-  100% { stroke-dashoffset: -100; opacity: 0; }
-}
-
-#skills .skills-map__nodes rect { fill: #171918; stroke: rgba(255, 255, 255, .12); stroke-width: 1; }
-#skills .skills-map__core { fill: #171918 !important; stroke: rgba(255, 255, 255, .18) !important; }
+#skills .skills-relay { min-width: 0; }
+#skills .skills-map { position: relative; width: min(100%, 560px); margin-inline: auto; min-width: 0; --hairline-plate: var(--skills-surface); --hairline-hi: #e4e3d5; --hairline-edge: #858b7d; --hairline-mid: #535d50; --hairline-lo: #343d32; }
+#skills .skills-map:has(.sil.hi) { --hairline-hi: #e69955; }
+#skills .skills-map__graphic { display: block; width: 100%; height: auto; color: var(--skills-ink); }
+#skills .skills-relay__logo { filter: brightness(0) invert(1); pointer-events: none; }
+#skills .skills-relay__logo--contrast { filter: grayscale(1); }
+#skills .skills-relay__logo--branch { filter: none; }
+#skills .skills-relay__fallback { fill: none; stroke: currentColor; stroke-linejoin: round; }
+#skills .skills-relay__controls:not([hidden]) { display: grid; gap: 10px; padding-top: 16px; border-top: 1px solid var(--skills-border); }
+#skills .skills-relay__read { min-height: 1.5em; color: var(--skills-ink); font: 12px/1.5 ui-monospace, monospace; text-align: center; }
+#skills .skills-relay__label { color: var(--skills-muted); font-size: 12px; }
+#skills #skills-relay-select { display: block; width: 100%; min-width: 0; min-height: 44px; padding: 10px 12px; border: 1px solid var(--skills-border); border-radius: 8px; background: var(--skills-surface); color: var(--skills-ink); color-scheme: dark; font: inherit; font-size: 16px; }
+#skills #skills-relay-select:focus-visible { outline: 2px solid var(--maincolor); outline-offset: 4px; }
 #skills .skills-categories { min-width: 0; }
 #skills .skills-category { position: relative; display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); gap: 8px 24px; padding: 24px 0; }
 #skills .skills-category::after { position: absolute; right: 0; bottom: 0; left: 0; height: 1px; background: var(--skills-border); content: ""; }
@@ -5720,21 +5717,18 @@ img.left {
 
 @media (max-width: 991px) {
   #skills .skills-layout { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-  #skills .skills-map { width: min(100%, 560px); justify-self: center; }
-  #skills .skills-map__graphic { width: min(100%, 470px); max-width: 100%; height: auto; }
+  #skills .skills-relay { width: min(100%, 560px); justify-self: center; }
   #skills .skills-categories { padding-top: 32px; border-top: 1px solid var(--skills-border); }
 }
 
 @media (max-width: 479px) {
   #skills .skills-heading { margin-bottom: 32px; }
   #skills .skills-layout { gap: 28px; padding: 16px; border-radius: 20px; }
-  #skills .skills-map__graphic { width: min(100%, 320px); }
   #skills .skills-category { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 22px 0; }
   #skills .skills-category > p, #skills .skills-technologies { grid-column: 1; grid-row: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #skills .skills-map__pulses { display: none; }
   #skills .skills-layout.is-pending, #skills .skills-layout.is-revealed, #contact .contact-layout.is-pending, #contact .contact-layout.is-revealed { animation: none !important; filter: none; opacity: 1; transform: none; }
 }
 /* ==================== Reusable Project Case Study ==================== */

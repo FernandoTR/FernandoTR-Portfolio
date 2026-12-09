@@ -712,50 +712,42 @@
                         </div>
 
                         <div class="skills-layout">
-                            <div class="skills-map" data-skills-map>
-                                <svg class="skills-map__graphic" id="skills-map-art" viewBox="0 0 560 700" width="560" height="700" aria-hidden="true" focusable="false">
-                                    <defs>
-                                        <pattern id="skills-map-dots" width="24" height="24" patternUnits="userSpaceOnUse">
-                                            <circle cx="12" cy="12" r="1" fill="currentColor" opacity=".13" />
-                                        </pattern>
-                                        <clipPath id="skills-core-clip">
-                                            <rect x="266" y="316" width="68" height="68" rx="12" />
-                                        </clipPath>
-                                    </defs>
-                                    <rect width="560" height="700" fill="url(#skills-map-dots)" />
-                                    <g class="skills-map__connections">
-                                        <path id="skills-link-csharp" pathLength="100" d="M124 99V236Q124 256 144 256H264Q280 256 280 272V304" />
-                                        <path id="skills-link-sql" pathLength="100" d="M444 99V236Q444 256 424 256H336Q320 256 320 272V304" />
-                                        <path id="skills-link-sap" pathLength="100" d="M464 350H346" />
-                                        <path id="skills-link-salesforce" pathLength="100" d="M432 620V500Q432 480 412 480H336Q320 480 320 464V396" />
-                                        <path id="skills-link-angular" pathLength="100" d="M144 620V500Q144 480 164 480H264Q280 480 280 464V396" />
-                                        <path id="skills-link-github" pathLength="100" d="M118 350H254" />
-                                    </g>
-                                    <g class="skills-map__pulses">
-                                        <use href="#skills-link-csharp" style="--pulse-delay: 0s" />
-                                        <use href="#skills-link-sql" style="--pulse-delay: -.7s" />
-                                        <use href="#skills-link-sap" style="--pulse-delay: -1.4s" />
-                                        <use href="#skills-link-salesforce" style="--pulse-delay: -2.1s" />
-                                        <use href="#skills-link-angular" style="--pulse-delay: -2.8s" />
-                                        <use href="#skills-link-github" style="--pulse-delay: -3.5s" />
-                                    </g>
-                                    <g class="skills-map__nodes">
-                                        <rect x="92" y="35" width="64" height="64" rx="16" />
-                                        <image class="skills-map__icon--brand" href="assets/imgs/skills/csharp-white.svg" x="107" y="49" width="34" height="36" />
-                                        <rect x="412" y="35" width="64" height="64" rx="16" />
-                                        <image href="assets/imgs/skills/sql-server.svg" x="424" y="47" width="40" height="40" />
-                                        <rect x="464" y="320" width="76" height="60" rx="16" />
-                                        <image class="skills-map__icon--brand" href="assets/imgs/skills/SAP-white.svg" x="475" y="336" width="54" height="28" />
-                                        <rect x="394" y="620" width="76" height="60" rx="16" />
-                                        <image class="skills-map__icon--brand" href="assets/imgs/skills/salesforce-white.svg" x="406" y="632" width="52" height="36" />
-                                        <rect x="112" y="620" width="64" height="64" rx="16" />
-                                        <image href="assets/imgs/skills/angular.svg" x="125" y="632" width="38" height="40" />
-                                        <rect x="54" y="318" width="64" height="64" rx="16" />
-                                        <image href="assets/imgs/skills/github_dark.svg" x="68" y="332" width="36" height="36" />
-                                    </g>
-                                    <rect class="skills-map__core" x="254" y="304" width="92" height="92" rx="20" />
-                                    <image href="assets/imgs/skills/Microsoft_.NET-white.svg" x="266" y="316" width="68" height="68" clip-path="url(#skills-core-clip)" />
-                                </svg>
+                            <div class="skills-relay">
+                                <div class="skills-map" data-skills-map>
+                                    <svg class="skills-map__graphic" id="skills-map-art" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label=".NET al centro de cuatro ramas: Backend, Frontend, Integraciones y Herramientas. El camino a cada tecnología se ilumina salto a salto." focusable="false">
+                                        <path class="skills-relay__fallback" d="M160 170Q160 166 166 163L194 149Q200 146 206 149L234 163Q240 166 240 170V177Q240 181 234 184L206 198Q200 201 194 198L166 184Q160 181 160 177Z" />
+                                        <image href="assets/imgs/skills/Microsoft_.NET-white.svg" x="182" y="158" width="36" height="22" />
+                                    </svg>
+                                </div>
+                                <div class="skills-relay__controls" hidden>
+                                    <span class="skills-relay__read" data-skills-read aria-hidden="true">Explora una tecnología</span>
+                                    <label class="skills-relay__label" for="skills-relay-select">Explorar stack</label>
+                                    <select id="skills-relay-select" data-skills-select aria-controls="skills-map-art">
+                                        <option value="">Selecciona una tecnología</option>
+                                        <option value="dotnet">.NET · Centro</option>
+                                        <optgroup label="Backend">
+                                            <option value="csharp">C#</option>
+                                            <option value="sql">SQL Server</option>
+                                            <option value="hana">SAP HANA</option>
+                                        </optgroup>
+                                        <optgroup label="Frontend">
+                                            <option value="angular">Angular</option>
+                                            <option value="javascript">JavaScript</option>
+                                            <option value="typescript">TypeScript</option>
+                                            <option value="jquery">jQuery</option>
+                                        </optgroup>
+                                        <optgroup label="Integraciones">
+                                            <option value="sap">SAP</option>
+                                            <option value="salesforce">Salesforce</option>
+                                            <option value="rest">REST API</option>
+                                        </optgroup>
+                                        <optgroup label="Herramientas">
+                                            <option value="github">GitHub</option>
+                                            <option value="azure">Azure DevOps</option>
+                                            <option value="postman">Postman</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
                             </div>
 
                             <div class="skills-categories">
@@ -786,7 +778,7 @@
                                     <h3>Herramientas y colaboración</h3>
                                     <p>Versiono código con Git y GitHub, documento APIs con Swagger y gestiono el trabajo con Azure DevOps y Scrum.</p>
                                     <ul class="skills-technologies" aria-label="Herramientas y colaboración">
-                                        <li>Git</li><li>GitHub</li><li>Azure DevOps</li><li>Swagger</li><li>Scrum</li>
+                                        <li>Git</li><li>GitHub</li><li>Azure DevOps</li><li>Postman</li><li>Swagger</li><li>Scrum</li>
                                     </ul>
                                 </div>
                             </div>
@@ -1009,6 +1001,9 @@
     <!-- custom scripts -->
     <script src="assets/js/scripts.js?v=20261019-hero-title-loop-5s"></script>
     <script src="assets/js/engineering.js?v=20261208-role-handwriting"></script>
+    <script src="assets/js/hairline-kernel.js"></script>
+    <script src="assets/js/skills-relay-host.js?v=20261208-stack-tour"></script>
+    <script type="module" src="assets/js/skills-relay.js?v=20261208-stack-tour"></script>
 
     <script>
         (function () {
