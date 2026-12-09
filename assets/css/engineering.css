@@ -77,57 +77,77 @@
     .hero-floor-light { transition: opacity 400ms ease; }
     .hero-floor-light.is-lit { opacity: .2; }
 }
-.engineering-home #home .hero-copy { padding: 0; }
+.engineering-home #home .hero-copy { container-type: inline-size; padding: 0; }
 .engineering-home #home .cont h1 {
     font-family: var(--font-vela-sans);
     color: var(--engineering-paper);
 }
-.hero-name > span { display: block; }
-.hero-name-stop { color: #e69955; }
-.engineering-home #home .hero-role { margin-top: 20px; color: var(--engineering-muted); }
-.hero-role strong { color: #e69955; }
+.engineering-home #home .hero-greeting {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 0;
+    color: var(--engineering-muted);
+}
+.engineering-home #home .hero-greeting::after {
+    order: -1;
+    flex: 0 0 28px;
+    margin-left: 0;
+    border-color: #e69955;
+    opacity: 1;
+}
+.engineering-home #home .hero-role { margin-top: 24px; }
+.hero-role-motion {
+    display: flex;
+    gap: .25em;
+    overflow: clip;
+    overflow-clip-margin: .12em;
+}
 .hero-role-accent {
-    position: relative;
-    isolation: isolate;
-    display: inline-block;
-    max-inline-size: 100%;
-    overflow-wrap: anywhere;
+    --hero-line-delay: 120ms;
+    color: #e69955;
 }
-.hero-role-accent > span { display: inline-block; max-inline-size: 100%; }
+.hero-role-word { display: flex; }
+.hero-role-word > span > span { display: block; transform-origin: center bottom; }
 @media (prefers-reduced-motion: no-preference) {
-    .hero-role-accent > span {
-        animation: hero-role-word 900ms cubic-bezier(.2, .7, .2, 1) 140ms backwards;
-    }
-    .hero-role-accent > span:nth-child(2) { animation-delay: 220ms; }
-    .hero-role-accent > span:nth-child(3) { animation-delay: 300ms; }
-    .hero-role-accent::after {
-        content: "";
-        position: absolute;
-        z-index: -1;
-        inset-inline: -.04em;
-        bottom: .27em;
-        height: .3em;
-        border-radius: .08em;
-        background: rgba(230, 153, 85, .32);
-        transform-origin: left center;
-        animation: hero-role-marker 5s cubic-bezier(.5, 0, .2, 1) 1.2s infinite backwards;
+    .hero-role-word > span > span {
+        animation: hero-letter-rise 500ms var(--engineering-ease) backwards;
+        animation-delay: calc(180ms + var(--hero-line-delay, 0ms) + var(--letter-index) * 30ms);
     }
 }
-@keyframes hero-role-word {
-    from { opacity: 0; transform: translateY(28px); filter: blur(10px); }
-}
-@keyframes hero-role-marker {
-    /* Keep the original 1.8s sweep and fade, then wait for the next cycle. */
-    0% { transform: scaleX(0); opacity: 1; }
-    10.08%, 27.36% { transform: scaleX(1); opacity: 1; }
-    36%, 100% { transform: scaleX(1); opacity: 0; }
+@keyframes hero-letter-rise {
+    from { transform: translateY(110%); }
 }
 .engineering-home #home .hero-lead { margin-top: 24px; color: var(--engineering-muted); }
 .engineering-home #home .hero-actions { gap: 12px; margin-top: 32px; align-items: center; }
-.engineering-home #home .hero-actions a { border-radius: 8px; padding: 16px 22px; min-height: 54px; max-width: 100%; white-space: normal; box-shadow: none; transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease; }
-.engineering-home #home .hero-actions .hero-action-primary { background: #e69955; border-color: #e69955; color: #0e0f0f; }
-.engineering-home #home .hero-actions .hero-action-secondary { border-color: #626357; }
-.engineering-home #home .hero-actions a:hover { transform: none; }
+.engineering-home #home .hero-actions a {
+    border-radius: 14px;
+    padding: 16px 22px;
+    min-height: 52px;
+    max-width: 100%;
+    white-space: normal;
+    box-shadow: none;
+    transition: color 250ms var(--engineering-ease), background-color 250ms var(--engineering-ease), border-color 250ms var(--engineering-ease);
+}
+.engineering-home #home .hero-actions .hero-action-primary {
+    position: relative;
+    overflow: hidden;
+    background: #e69955;
+    border-color: #e69955;
+    color: #0e0f0f;
+}
+.engineering-home #home .hero-actions .hero-action-secondary {
+    background: transparent;
+    color: var(--engineering-paper);
+    border-color: #777767;
+}
+.engineering-home #home .hero-actions a:hover,
+.engineering-home #home .hero-actions a:hover .hero-action-icon { transform: none; }
+.engineering-home #home .hero-actions .hero-action-secondary:is(:focus-visible, :active) {
+    background: var(--engineering-paper);
+    border-color: var(--engineering-paper);
+    color: #0e0f0f;
+}
 .engineering-home #home .hero-social-links { gap: 8px; }
 .engineering-home #home .hero-social-link { display: grid; place-items: center; min-width: 2.25rem; min-height: 2.75rem; color: var(--engineering-muted); transition: color 180ms ease; }
 .engineering-home #home .hero-social-link i { font-size: var(--text-heading-sm); }
@@ -258,9 +278,9 @@
 .engineering-home #home .engineering-signature .hero-social-links { margin-left: auto; flex: 0 0 auto; }
 
 @media (prefers-reduced-motion: no-preference) {
-    .engineering-home #home .hero-name { animation: core-rise 700ms var(--engineering-ease) 80ms backwards; }
-    .engineering-home #home .hero-lead { animation: core-rise 700ms var(--engineering-ease) 200ms backwards; }
-    .engineering-home #home .hero-actions { animation: core-rise 700ms var(--engineering-ease) 260ms backwards; }
+    .engineering-home #home .hero-greeting { animation: core-rise 600ms var(--engineering-ease) 80ms backwards; }
+    .engineering-home #home .hero-lead { animation: core-rise 600ms var(--engineering-ease) 360ms backwards; }
+    .engineering-home #home .hero-actions { animation: core-rise 600ms var(--engineering-ease) 480ms backwards; }
     .engineering-home #home .engineering-signature { animation: core-rise 700ms var(--engineering-ease) 320ms backwards; }
     .project-core-scene { animation: core-enter 1100ms var(--engineering-ease) 250ms backwards; }
     .project-core.is-enhanced .project-core-float { animation: core-float 6.5s ease-in-out infinite alternate paused; }
@@ -300,7 +320,46 @@
 
 @media (hover: hover) and (pointer: fine) {
     .engineering-home #home .hero-social-link:hover { color: #e69955; }
-    .engineering-home #home .hero-actions .hero-action-primary:hover { background: #bbbaa6; border-color: #bbbaa6; color: #0e0f0f; }
+    .hero-role-word > span:hover > span { color: #e69955; }
+    .engineering-home #home .hero-actions .hero-action-primary:hover { background: #f0ac70; border-color: #f0ac70; }
+    .engineering-home #home .hero-actions .hero-action-secondary:hover {
+        background: var(--engineering-paper);
+        border-color: var(--engineering-paper);
+        color: #0e0f0f;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .hero-role-word > span > span {
+        transition: transform 700ms cubic-bezier(.34, 1.56, .64, 1);
+    }
+    .hero-role-word > span:hover > span {
+        transform: translateY(.07em) scale(1.04, .9);
+        transition-duration: 70ms;
+    }
+    .engineering-home #home .hero-actions .hero-action-primary {
+        transition: background-color 250ms var(--engineering-ease), border-color 250ms var(--engineering-ease),
+            transform 250ms var(--engineering-ease), box-shadow 250ms var(--engineering-ease);
+    }
+    .engineering-home #home .hero-actions .hero-action-primary::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(100deg, transparent 30%, #ffffff60 50%, transparent 70%);
+        transform: translateX(-120%);
+        pointer-events: none;
+    }
+    .engineering-home #home .hero-actions .hero-action-primary:hover:not(:active) {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px -12px #e6995570;
+    }
+    .engineering-home #home .hero-actions .hero-action-primary:hover::after {
+        transform: translateX(120%);
+        transition: transform 700ms var(--engineering-ease);
+    }
+    .engineering-home #home .hero-actions .hero-action-primary:hover .hero-action-icon {
+        transform: translateX(5px);
+    }
 }
 
 @media (max-width: 1199px) {

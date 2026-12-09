@@ -81,21 +81,19 @@ p { font-size: var(--text-body); font-weight: 400; line-height: var(--leading-bo
 }
 #contact .contact-title .main-color { font-style: italic; }
 
-.engineering-home #home .hero-name {
-    font-size: clamp(3.25rem, calc(2.25rem + 4vw), 6rem);
-    font-weight: 500;
-    line-height: 1.05;
-    letter-spacing: -.025em;
-    overflow-wrap: anywhere;
+.engineering-home #home .hero-greeting {
+    font-family: var(--font-inter-gs-inter-2020-11);
+    font-size: var(--text-caption);
+    line-height: var(--leading-caption);
+    letter-spacing: .16em;
+    text-transform: uppercase;
 }
 .engineering-home #home .hero-role {
-    font-size: clamp(1.375rem, calc(1rem + 1vw), 2rem);
+    font-size: min(6rem, 13.5cqi);
     font-weight: 500;
-    line-height: 1.4;
+    line-height: 1.05;
     letter-spacing: var(--tracking-heading);
-    text-wrap: balance;
 }
-.engineering-home #home .hero-role strong { font-weight: 600; white-space: normal; }
 .engineering-home #home .hero-lead {
     font-size: clamp(var(--text-subheading), calc(1rem + .28vw), var(--text-heading-sm));
     line-height: 1.6;
