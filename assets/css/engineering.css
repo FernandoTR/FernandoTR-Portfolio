@@ -401,7 +401,7 @@
     90%, 100% { transform: translateY(250%); opacity: 0; }
 }
 
-.engineering-home #portfolio { padding-top: 52px !important; }
+.engineering-home #portfolio { padding-block-start: clamp(32px, 4vw, 40px); }
 .engineering-home #portfolio .sec-head { border: 0; padding-bottom: 0 !important; margin-bottom: 40px !important; }
 .engineering-home #portfolio .sub-title { font-size: clamp(28px, 3vw, 42px); text-transform: none; letter-spacing: -.03em; font-weight: 500; color: var(--engineering-paper); }
 .engineering-home #portfolio .portfolio-subtitle { color: var(--engineering-muted); font-size: 14px; max-width: 70ch; }
@@ -497,7 +497,6 @@
     .engineering-home #home .hero-actions a { min-height: 50px; padding-inline: 14px; }
     .engineering-signature { margin-top: 24px; }
     .engineering-home #home .project-core { margin-top: -16px; }
-    .engineering-home #portfolio { padding-top: 42px !important; }
     .engineering-home #portfolio .portfolio-grid { gap: 36px; }
     .engineering-home #portfolio .cont h3 { font-size: 22px; }
 }
