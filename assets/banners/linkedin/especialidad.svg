@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-labelledby="title">
+  <title id="title">Fernando Torres · Desarrollador Full Stack .NET</title>
+  <defs>
+    <pattern id="grid" width="84" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 24 42 0 84 24 42 48Z" fill="none" stroke="#bbbaa6" stroke-opacity=".2"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white"/><stop offset="1"/></linearGradient>
+    <mask id="edge"><rect width="530" height="396" fill="url(#fade)"/></mask>
+    <linearGradient id="core-metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#454239"/><stop offset="1" stop-color="#1b1e1a"/></linearGradient>
+    <linearGradient id="core-edge"><stop stop-color="#c2b49b"/><stop offset="1" stop-color="#625e51"/></linearGradient>
+    <linearGradient id="core-side"><stop stop-color="#393b32"/><stop offset=".5" stop-color="#20241e"/><stop offset="1" stop-color="#303329"/></linearGradient>
+    <linearGradient id="core-seam"><stop stop-color="#f4c190"/><stop offset=".5" stop-color="#e69955"/><stop offset="1" stop-color="#af7140"/></linearGradient>
+    <path id="core-wall" d="M-161 0A29.39 16.97 0 0 0-152.42 12L-20.78 88A29.39 16.97 0 0 0 20.78 88L152.42 12A29.39 16.97 0 0 0 161 0V10A29.39 16.97 0 0 1 152.42 22L20.78 98A29.39 16.97 0 0 1-20.78 98L-152.42 22A29.39 16.97 0 0 1-161 10Z"/>
+    <g id="core-plate">
+      <use href="#core-wall" fill="url(#core-side)"/>
+      <g transform="matrix(.866 .5 -.866 .5 0 0)">
+        <rect x="-100" y="-100" width="200" height="200" rx="24" fill="url(#core-metal)" stroke="url(#core-edge)"/>
+        <rect x="-94" y="-94" width="188" height="188" rx="18" fill="none" stroke="#c2b49b" stroke-opacity=".28"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="1584" height="396" fill="#0e0f0f"/>
+  <rect width="530" height="396" fill="url(#grid)" mask="url(#edge)"/>
+  <g transform="translate(180 111) scale(.61)" fill="none">
+    <g transform="translate(0 61) scale(1.51)">
+      <use href="#core-plate"/>
+      <path d="m67 66 2-1m9-5 2-1m9-5 2-1" stroke="#111310" stroke-linecap="round" stroke-width="3"/>
+    </g>
+    <g transform="translate(0 46) scale(1.51)">
+      <use href="#core-plate"/>
+      <path d="m-133 28 90 52m87 0 90-52" stroke="#777466" stroke-width=".9"/>
+    </g>
+    <g transform="translate(0 12) scale(1.36)">
+      <use href="#core-wall" y="15" fill="url(#core-seam)"/>
+      <use href="#core-wall" y="8" fill="url(#core-side)"/>
+      <use href="#core-plate"/>
+      <path d="m-120 38 3 1.7m7 4 3 1.7m16 9 23 13m129 3 3-1.7m7-4 3-1.7m14-8 16-9" stroke="#101210" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <use href="#core-plate" transform="translate(0 6) scale(.91)"/>
+    <g transform="scale(.91)">
+      <use href="#core-plate"/>
+      <rect x="-77" y="-77" width="154" height="154" rx="14" transform="matrix(.866 .5 -.866 .5 0 0)" fill="#33342e" stroke="#69685b"/>
+      <text transform="scale(1 .62)" y="16" text-anchor="middle" fill="#ece9df" font-family="Vela Sans, Inter, Segoe UI, sans-serif" font-size="54">.NET</text>
+    </g>
+  </g>
+  <g font-family="Vela Sans, Inter, Segoe UI, sans-serif">
+    <text x="428" y="80" font-size="22" fill="#bbbaa6">Fernando Torres</text>
+    <text x="424" y="159" font-size="72" font-weight="500" letter-spacing="-3" fill="white">Desarrollador</text>
+    <text x="424" y="235" font-size="79" font-weight="600" letter-spacing="-3" fill="#e69955">Full Stack .NET</text>
+    <text x="428" y="288" font-size="25" fill="#bbbaa6">Desarrollo e integro sistemas empresariales con .NET.</text>
+    <path d="M428 326h35" stroke="#e69955" stroke-width="2"/>
+    <text x="480" y="333" font-size="20" fill="white">fernandotorres.lat</text>
+  </g>
+</svg>

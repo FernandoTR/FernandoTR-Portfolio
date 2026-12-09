@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" role="img" aria-labelledby="title">
+  <title id="title">Fernando Torres · Automatizo procesos y mejoro la calidad de los datos</title>
+  <rect width="1584" height="396" fill="#0e0f0f"/>
+  <g fill="none" stroke="#bbbaa6" stroke-width="2" opacity=".56">
+    <path d="M-2 37h114l160 160h106M-2 93h113l104 104h57M-2 149h112l48 48h57M-2 253h113l56-56M-2 309h114l112-112M-2 365h114l168-168"/>
+  </g>
+  <path d="M0 197h378" stroke="#e69955" stroke-width="3"/>
+  <circle cx="378" cy="197" r="7" fill="#e69955"/>
+  <g font-family="Vela Sans, Inter, Segoe UI, sans-serif">
+    <text x="430" y="85" font-size="23" fill="#bbbaa6">Fernando Torres  /  Desarrollador Full Stack .NET</text>
+    <text x="426" y="170" font-size="65" letter-spacing="-2" fill="white">Automatizo procesos.</text>
+    <text x="426" y="244" font-size="65" letter-spacing="-2" fill="#e69955">Mejoro la calidad de los datos.</text>
+    <text x="430" y="306" font-size="25" fill="#bbbaa6">Integro sistemas empresariales con .NET.</text>
+    <text x="430" y="345" font-size="20" fill="white">fernandotorres.lat</text>
+  </g>
+</svg>

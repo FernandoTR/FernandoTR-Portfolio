@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" role="img" aria-labelledby="title">
+  <title id="title">Fernando Torres · Más de diez años construyendo software empresarial</title>
+  <rect width="1584" height="396" fill="#101111"/>
+  <!-- Monograma construido sobre dos trazos que comparten la barra superior. -->
+  <path d="M-42 68h354v38H161v179h-42V106H36v57h62v37H36v85H-6V68" fill="#e69955"/>
+  <g font-family="Vela Sans, Inter, Segoe UI, sans-serif">
+    <text x="422" y="88" fill="#e69955" font-size="23">Desarrollador Full Stack .NET</text>
+    <text x="414" y="201" fill="white" font-size="107" font-weight="500" letter-spacing="-5">Fernando Torres</text>
+    <path d="M422 242h880" stroke="#bbbaa6" opacity=".42"/>
+    <text x="422" y="287" fill="#bbbaa6" font-size="26">Más de 10 años construyendo software empresarial.</text>
+    <text x="422" y="334" fill="#e69955" font-size="20">fernandotorres.lat</text>
+  </g>
+</svg>
