@@ -6188,16 +6188,20 @@ img.left {
 }
 
 /* TradingBook case study */
-.project-trading .caption {
-  text-align: left !important;
-}
-
 .project-trading {
   padding: 88px 0 96px;
 }
 
+.project-trading .caption {
+  text-align: center;
+}
+
+.project-trading .caption h1 {
+  margin-inline: auto;
+}
+
 .project-trading .project-hero-copy {
-  margin-left: 0;
+  margin-inline: auto;
   max-width: 720px;
 }
 
@@ -6217,6 +6221,7 @@ img.left {
 .project-trading .project-hero-actions {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 24px;
   margin-top: 24px;
 }
@@ -6547,10 +6552,6 @@ img.left {
     padding-bottom: 64px;
   }
 
-  .project-trading .caption {
-    text-align: left !important;
-  }
-
   .project-trading .caption h1 {
     font-size: clamp(34px, 9vw, 42px);
   }
@@ -6560,7 +6561,7 @@ img.left {
   }
 
   .project-trading .project-hero-actions {
-    align-items: flex-start;
+    align-items: center;
     flex-direction: column;
     gap: 8px;
   }
