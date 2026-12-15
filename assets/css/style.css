@@ -6369,8 +6369,12 @@ img.left {
   line-height: 1.75;
 }
 
-/* Captura del hero a todo el ancho de la ventana (full-bleed). */
+/* Captura del hero a todo el ancho de la ventana (full-bleed), con margen lateral para que el aura respire. */
 .project-trading .project-hero-shell {
+  --project-hero-gutter: clamp(12px, 2.5vw, 40px);
+  left: 50%;
+  width: calc(min(100vw, 1500px) - (var(--project-hero-gutter) * 2));
+  max-width: none;
   margin: 44px 0 64px !important;
   isolation: isolate;
   overflow: visible;
@@ -6379,6 +6383,7 @@ img.left {
   border-radius: 16px;
   background: #090b0f;
   box-shadow: 0 28px 80px rgba(0,0,0,.42);
+  transform: translateX(-50%);
 }
 
 .project-trading .project-hero-aura {
