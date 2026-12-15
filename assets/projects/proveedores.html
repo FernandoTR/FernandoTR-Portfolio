@@ -44,9 +44,9 @@
     <link rel="stylesheet" href="../../assets/css/plugins/glightbox.min.css">
 
     <!-- Core Style Css -->
-    <link rel="stylesheet" href="../../assets/css/style.css?v=20261113-typography">
+    <link rel="stylesheet" href="../../assets/css/style.css?v=20261215-hero-bleed">
     <link rel="stylesheet" href="../../assets/css/typography.css?v=20261209-typeset">
-    <link rel="stylesheet" href="../../assets/css/trading.css?v=20261115-architecture-type">
+    <link rel="stylesheet" href="../../assets/css/trading.css?v=20261214-stack-chips">
     <link rel="stylesheet" href="../../assets/css/proveedores.css?v=20261115">
     <noscript>
         <style>.loader-wrap, .cursor { display: none !important; }</style>
@@ -169,9 +169,8 @@
                     </div>
 
                     <div class="col-lg-10 mt-100">
-                        <div class="project-hero-carousel" role="region" aria-roledescription="carrusel" aria-label="Capturas del Portal de Proveedores">
-                            <div class="project-hero-shell" id="providers-hero-slides">
-                                <svg class="project-hero-aura" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                        <div class="project-hero-shell">
+                            <svg class="project-hero-aura" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                                     <defs>
                                         <rect id="providers-aura-outline" width="100%" height="100%" rx="14" pathLength="100" />
                                         <filter id="providers-aura-soft" x="-30%" y="-60%" width="160%" height="220%" color-interpolation-filters="sRGB">
@@ -208,34 +207,25 @@
                                     <use href="#providers-aura-outline" class="project-aura-line project-aura-orange" mask="url(#providers-aura-line-orange-fade)" />
                                     <use href="#providers-aura-outline" class="project-aura-line project-aura-core" mask="url(#providers-aura-line-orange-fade)" />
                                 </svg>
-                                <a href="../../assets/imgs/works/PortalProveedores_inicio.png" class="glightbox project-hero-slide" data-gallery="proveedores-hero" data-caption="Pantalla de bienvenida y acceso al Portal de Proveedores." aria-label="Ampliar pantalla de bienvenida del Portal de Proveedores">
+                                <a href="../../assets/imgs/works/PortalProveedores_inicio.png" class="glightbox project-hero-slide is-active" data-gallery="proveedores-hero" aria-label="Ampliar pantalla de bienvenida del Portal de Proveedores">
                                     <picture>
                                         <source srcset="../../assets/imgs/works/PortalProveedores_inicio.webp" type="image/webp">
                                         <img src="../../assets/imgs/works/PortalProveedores_inicio.png" alt="Pantalla de bienvenida del Portal de Proveedores con acceso a la cuenta" width="1832" height="912" decoding="async" fetchpriority="high">
                                     </picture>
                                 </a>
-                                <a href="../../assets/imgs/works/PortalProveedores_Detail01.png" class="glightbox project-hero-slide" data-gallery="proveedores-hero" data-caption="Lista de documentos procesados, archivos adjuntos y facturas relacionadas." aria-label="Ampliar lista de documentos procesados y facturas relacionadas" hidden>
+                                <a href="../../assets/imgs/works/PortalProveedores_Detail01.png" class="glightbox project-hero-slide" data-gallery="proveedores-hero" aria-label="Ampliar lista de documentos procesados y facturas relacionadas" hidden>
                                     <picture>
                                         <source srcset="../../assets/imgs/works/PortalProveedores_Detail01.webp" type="image/webp">
                                         <img src="../../assets/imgs/works/PortalProveedores_Detail01.png" alt="Documentos procesados con archivos XML y PDF adjuntos, y sus facturas relacionadas" width="2291" height="1039" decoding="async">
                                     </picture>
                                 </a>
-                            </div>
-                            <p class="project-hero-caption" id="providers-hero-caption">Pantalla de bienvenida y acceso al Portal de Proveedores.</p>
-                            <button class="project-hero-motion" type="button" aria-pressed="false" aria-controls="providers-hero-slides" aria-describedby="providers-hero-caption"></button>
+                            <button class="project-hero-motion" type="button" aria-pressed="false"></button>
                         </div>
 
-                        <nav class="trading-case-nav" aria-label="Contenido del caso de estudio">
-                            <a href="#funciones">Funciones</a>
-                            <a href="#detalles">Proyecto y stack</a>
-                            <a href="#arquitectura">Arquitectura</a>
-                            <a href="#resultado">Contribución y resultado</a>
-                        </nav>
-
-                        <div class="row justify-content-center mt-30 mb-50">
+                        <div class="row justify-content-center mt-100 mb-50">
                             <div class="col-lg-12">
                                 <div class="mt-20 main-post project-capabilities trading-functions" id="funciones">
-                                    <h2>Funciones principales</h2>
+                                    <h2>Funciones <em class="main-color">principales</em></h2>
                                     <div class="project-feature-grid">
                                         <article class="project-feature-card">
                                             <span class="project-feature-icon" aria-hidden="true">
@@ -291,45 +281,90 @@
                                 <section class="trading-facts" id="detalles" aria-labelledby="providers-facts-title">
                                     <div class="trading-facts-overview">
                                         <header class="trading-facts-intro">
-                                            <h2 id="providers-facts-title">Detalles del proyecto</h2>
+                                            <h2 id="providers-facts-title">Detalles del <em class="main-color">proyecto</em></h2>
                                             <p>Al recibir una factura, el portal revisa sus archivos XML y PDF, valida el UUID, el RFC, los importes y la sociedad receptora, y detecta documentos duplicados. Después, relaciona la factura con SAP Business One y permite consultar su estado de pago.</p>
                                             <a class="trading-facts-source" href="#contribucion">Ver mi contribución <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
                                         </header>
-                                        <dl class="trading-facts-meta">
-                                            <div><dt>Año</dt><dd>2024</dd></div>
-                                            <div><dt>Empresa</dt><dd>IT Consultant</dd></div>
-                                            <div><dt>Proyecto</dt><dd>Sistema empresarial / aplicación web</dd></div>
-                                            <div><dt>Rol</dt><dd>Full Stack .NET Developer</dd></div>
-                                            <div><dt>Integración</dt><dd>SAP Business One, SQL Server y SAP DI API</dd></div>
-                                            <div><dt>Disponibilidad</dt><dd>Proyecto interno / no público</dd></div>
-                                        </dl>
+                                        <ul class="trading-facts-list">
+                                            <li class="trading-facts-item">
+                                                <span class="trading-facts-icon" aria-hidden="true">
+                                                    <svg viewBox="0 0 24 24" fill="none">
+                                                        <rect stroke="currentColor" x="4" y="5.5" width="16" height="15" rx="2.5" />
+                                                        <path stroke="currentColor" d="M8 3.5v4M16 3.5v4M4 10.5h16" />
+                                                    </svg>
+                                                </span>
+                                                <span class="trading-facts-term">Año</span>
+                                                <span class="trading-facts-detail">2024</span>
+                                            </li>
+                                            <li class="trading-facts-item">
+                                                <span class="trading-facts-icon" aria-hidden="true">
+                                                    <svg viewBox="0 0 24 24" fill="none">
+                                                        <rect stroke="currentColor" x="3.5" y="7.5" width="17" height="12" rx="2.5" />
+                                                        <path stroke="currentColor" d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3.5 13h17" />
+                                                    </svg>
+                                                </span>
+                                                <span class="trading-facts-term">Proyecto</span>
+                                                <span class="trading-facts-detail">Sistema empresarial / aplicación web</span>
+                                            </li>
+                                            <li class="trading-facts-item">
+                                                <span class="trading-facts-icon" aria-hidden="true">
+                                                    <svg viewBox="0 0 24 24" fill="none">
+                                                        <circle stroke="currentColor" cx="12" cy="8.5" r="3.5" />
+                                                        <path stroke="currentColor" d="M5 20c1.2-3.4 3.9-5 7-5s5.8 1.6 7 5" />
+                                                    </svg>
+                                                </span>
+                                                <span class="trading-facts-term">Rol</span>
+                                                <span class="trading-facts-detail">Full Stack .NET Developer</span>
+                                            </li>
+                                            <li class="trading-facts-item">
+                                                <span class="trading-facts-icon" aria-hidden="true">
+                                                    <svg viewBox="0 0 24 24" fill="none">
+                                                        <path stroke="currentColor" d="M12 3.5 3.5 8 12 12.5 20.5 8 12 3.5Z" />
+                                                        <path stroke="currentColor" d="m4.5 12 7.5 4 7.5-4M4.5 16l7.5 4 7.5-4" />
+                                                    </svg>
+                                                </span>
+                                                <span class="trading-facts-term">Integración</span>
+                                                <span class="trading-facts-detail">SAP Business One, SQL Server y SAP DI API</span>
+                                            </li>
+                                        </ul>
                                     </div>
                                     <div class="trading-facts-stack">
                                         <h3>Tecnologías utilizadas</h3>
-                                        <div class="trading-stack-groups">
+                                        <div class="trading-stack-groups trading-stack-chips">
                                             <div class="trading-stack-group">
                                                 <h4>Backend y validación</h4>
-                                                <ul><li>ASP.NET MVC</li><li>C#</li><li>CFDI / Anexo 20</li></ul>
+                                                <ul>
+                                                    <li><i class="fab fa-microsoft" aria-hidden="true"></i>ASP.NET MVC</li>
+                                                    <li><i class="fas fa-code" aria-hidden="true"></i>C#</li>
+                                                    <li><i class="fas fa-file-invoice" aria-hidden="true"></i>CFDI / Anexo 20</li>
+                                                </ul>
                                             </div>
                                             <div class="trading-stack-group">
                                                 <h4>Datos e integración</h4>
-                                                <ul><li>SQL Server</li><li>SAP Business One</li><li>SAP DI API</li></ul>
+                                                <ul>
+                                                    <li><i class="fas fa-database" aria-hidden="true"></i>SQL Server</li>
+                                                    <li><i class="fas fa-cubes" aria-hidden="true"></i>SAP Business One</li>
+                                                    <li><i class="fas fa-plug" aria-hidden="true"></i>SAP DI API</li>
+                                                </ul>
                                             </div>
                                             <div class="trading-stack-group">
                                                 <h4>Interfaz</h4>
-                                                <ul><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li></ul>
+                                                <ul>
+                                                    <li><i class="fab fa-js" aria-hidden="true"></i>JavaScript</li>
+                                                    <li><i class="fab fa-js-square" aria-hidden="true"></i>jQuery</li>
+                                                    <li><i class="fab fa-bootstrap" aria-hidden="true"></i>Bootstrap</li>
+                                                </ul>
                                             </div>
                                         </div>
                                     </div>
                                 </section>
                             </div>
-                        </div>
 
-                        <div class="row justify-content-center mt-30">
                             <div class="col-lg-12">
+                                <div class="cont md-mb50">
                                 <section class="trading-architecture" id="arquitectura" aria-labelledby="providers-architecture-title">
                                     <header class="trading-section-head">
-                                        <h2 id="providers-architecture-title">Arquitectura e integración</h2>
+                                        <h2 id="providers-architecture-title">Arquitectura e <em class="main-color">integración</em></h2>
                                         <p><span class="trading-section-lead">Del CFDI al seguimiento documental.</span><span class="trading-section-instruction">Selecciona una capa para explorar sus responsabilidades y conexiones.</span></p>
                                     </header>
                                     <div class="architecture-explorer providers-explorer" data-architecture data-architecture-initial="validation">
@@ -405,8 +440,6 @@
                                         <p class="trading-sr-only" data-architecture-status role="status" aria-live="polite" aria-atomic="true"></p>
                                     </div>
                                 </section>
-                            </div>
-                        </div>
 
                         <section class="mt-40 project-impact-grid trading-outcomes" id="resultado" aria-label="Control documental, mi contribución y resultado">
                             <article class="project-impact-card">
@@ -415,7 +448,7 @@
                                         <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 19 6.5v4.7c0 4.4-2.9 7.9-7 9.5-4.1-1.6-7-5.1-7-9.5V6.5Z" /><path d="m9 12.2 2 2 4-4.4" /></svg>
                                     </span>
                                     <div>
-                                        <h2>Control documental</h2>
+                                        <h2>Control <em class="main-color">documental</em></h2>
                                         <p class="project-impact-intro">Reglas que revisan los documentos antes de integrarlos con SAP Business One.</p>
                                     </div>
                                 </header>
@@ -433,7 +466,7 @@
                                         <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="6" height="5" rx="1.2" /><rect x="14" y="5" width="6" height="5" rx="1.2" /><rect x="9" y="15" width="6" height="5" rx="1.2" /><path d="M7 10v2.5h10V10m-5 2.5V15" /></svg>
                                     </span>
                                     <div>
-                                        <h2>Mi contribución</h2>
+                                        <h2>Mi <em class="main-color">contribución</em></h2>
                                         <p class="project-impact-intro">Desarrollo de las funciones y la integración del portal.</p>
                                     </div>
                                 </header>
@@ -464,6 +497,9 @@
                                 </ul>
                             </article>
                         </section>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -556,15 +592,12 @@
             let heroTimer;
             const heroSlides = [...providersHero.querySelectorAll('.project-hero-slide')];
             const auraTracks = [...providersHero.querySelectorAll('.project-aura-track')];
-            const carousel = providersHero.parentElement;
-            const motionButton = carousel.querySelector('.project-hero-motion');
-            const caption = carousel.querySelector('.project-hero-caption');
+            const motionButton = providersHero.querySelector('.project-hero-motion');
             const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
             const advanceHero = () => {
                 heroSlides[slideIndex].hidden = true;
                 slideIndex = (slideIndex + 1) % heroSlides.length;
                 heroSlides[slideIndex].hidden = false;
-                caption.textContent = heroSlides[slideIndex].dataset.caption;
                 auraTurns += 1;
                 auraTracks.forEach(track => {
                     const start = track.classList.contains('project-aura-orange') ? 12 : -38;

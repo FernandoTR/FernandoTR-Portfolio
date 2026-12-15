@@ -44,9 +44,9 @@
     <link rel="stylesheet" href="../../assets/css/plugins/glightbox.min.css">
 
     <!-- Core Style Css -->
-    <link rel="stylesheet" href="../../assets/css/style.css?v=20261114-typeset">
+    <link rel="stylesheet" href="../../assets/css/style.css?v=20261215-hero-bleed">
     <link rel="stylesheet" href="../../assets/css/typography.css?v=20261209-typeset">
-    <link rel="stylesheet" href="../../assets/css/trading.css?v=20261115-architecture-type">
+    <link rel="stylesheet" href="../../assets/css/trading.css?v=20261214-stack-chips">
     <link rel="stylesheet" href="../../assets/css/viaticos.css?v=20261115">
     <noscript>
         <style>.loader-wrap, .cursor { display: none !important; }</style>
@@ -183,8 +183,7 @@
                     <div class="col-lg-10 mt-100">
 
                         <!-- ==================== GALLERY ==================== -->
-                        <figure class="project-hero-carousel" role="region" aria-roledescription="carrusel" aria-label="Capturas del Portal de Viáticos">
-                            <div class="project-hero-shell" id="viaticos-hero-slides">
+                        <div class="project-hero-shell">
                                 <svg class="project-hero-aura" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
                                     <defs>
                                         <rect id="viaticos-aura-outline" width="100%" height="100%" rx="14" pathLength="100" />
@@ -222,37 +221,30 @@
                                     <use href="#viaticos-aura-outline" class="project-aura-line project-aura-orange" mask="url(#viaticos-aura-line-orange-fade)" />
                                     <use href="#viaticos-aura-outline" class="project-aura-line project-aura-core" mask="url(#viaticos-aura-line-orange-fade)" />
                                 </svg>
-                                <a href="../../assets/imgs/works/PortalViaticos_inicio.png" class="glightbox project-hero-slide is-active" data-gallery="viaticos-hero" data-caption="Vista principal del Portal de Viáticos" aria-label="Ampliar vista principal del Portal de Viáticos">
+                                <a href="../../assets/imgs/works/PortalViaticos_inicio.png" class="glightbox project-hero-slide is-active" data-gallery="viaticos-hero" aria-label="Ampliar vista principal del Portal de Viáticos">
                                     <picture>
                                         <img src="../../assets/imgs/works/PortalViaticos_inicio.png" alt="Vista principal del Portal de Viáticos" width="1920" height="1080" decoding="async" fetchpriority="high">
                                     </picture>
                                 </a>
-                                <a href="../../assets/imgs/works/PortalViaticos_Detail01.png" class="glightbox project-hero-slide" data-gallery="viaticos-hero" data-caption="Creación de solicitud con datos de viaje, importes y documentación inicial." aria-label="Ampliar creación de solicitud de viáticos" hidden>
+                                <a href="../../assets/imgs/works/PortalViaticos_Detail01.png" class="glightbox project-hero-slide" data-gallery="viaticos-hero" aria-label="Ampliar creación de solicitud de viáticos" hidden>
                                     <picture>
                                         <source srcset="../../assets/imgs/works/PortalViaticos_Detail01.webp" type="image/webp">
                                         <img src="../../assets/imgs/works/PortalViaticos_Detail01.png" alt="Creación de solicitud con datos de viaje, importes y documentación inicial" width="2130" height="1041" loading="lazy" decoding="async">
                                     </picture>
                                 </a>
-                                <a href="../../assets/imgs/works/PortalViaticos_Detail02.png" class="glightbox project-hero-slide" data-gallery="viaticos-hero" data-caption="Comprobación de gastos con evidencias, documentos fiscales y seguimiento de estatus." aria-label="Ampliar comprobación de gastos de viáticos" hidden>
+                                <a href="../../assets/imgs/works/PortalViaticos_Detail02.png" class="glightbox project-hero-slide" data-gallery="viaticos-hero" aria-label="Ampliar comprobación de gastos de viáticos" hidden>
                                     <picture>
                                         <source srcset="../../assets/imgs/works/PortalViaticos_Detail02.webp" type="image/webp">
                                         <img src="../../assets/imgs/works/PortalViaticos_Detail02.png" alt="Comprobación de gastos con evidencias, documentos fiscales y seguimiento de estatus" width="2073" height="1017" loading="lazy" decoding="async">
                                     </picture>
                                 </a>
-                            </div>
-                            <figcaption class="project-hero-caption" id="viaticos-hero-caption">Vista principal del Portal de Viáticos</figcaption>
-                            <button class="project-hero-motion" type="button" aria-pressed="false" aria-controls="viaticos-hero-slides" aria-describedby="viaticos-hero-caption" hidden></button>
-                        </figure>
+                            <button class="project-hero-motion" type="button" aria-pressed="false"></button>
+                        </div>
 
-                        <nav class="trading-case-nav" aria-label="Secciones del caso de estudio">
-                            <a href="#funciones">Funciones</a>
-                            <a href="#detalles">Proyecto y stack</a>
-                            <a href="#arquitectura">Arquitectura</a>
-                            <a href="#resultado">Contribución y resultado</a>
-                        </nav>
-
-                        <section class="main-post project-capabilities trading-functions" id="funciones" aria-labelledby="viaticos-capabilities-title">
-                            <h2 id="viaticos-capabilities-title">Qué permite hacer el portal</h2>
+                        <div class="row justify-content-center mt-100 mb-50">
+                            <div class="col-lg-12">
+                        <section class="mt-20 main-post project-capabilities trading-functions" id="funciones" aria-labelledby="viaticos-capabilities-title">
+                            <h2 id="viaticos-capabilities-title">Qué permite hacer <em class="main-color">el portal</em></h2>
                             <div class="project-feature-grid">
                                 <article class="project-feature-card">
                                     <span class="project-feature-icon" aria-hidden="true">
@@ -302,50 +294,98 @@
                                 </article>
                             </div>
                         </section>
+                            </div>
+                        </div>
 
+                        <div class="row justify-content-center mt-30">
+                            <div class="col-lg-12">
                         <section class="trading-facts" id="detalles" aria-labelledby="viaticos-project-details-title">
                             <div class="trading-facts-overview">
                                 <header class="trading-facts-intro">
-                                    <h2 id="viaticos-project-details-title">Detalles del proyecto</h2>
+                                    <h2 id="viaticos-project-details-title">Detalles del <em class="main-color">proyecto</em></h2>
                                     <p>La gestión de viáticos dependía de procesos manuales, documentos dispersos y acceso directo a SAP Business One. El portal centraliza solicitudes, comprobaciones y autorizaciones, aplica validaciones fiscales y sincroniza operaciones con SAP para mantener la consistencia contable. Así, los usuarios finales pueden trabajar sin licencias ni acceso directo al ERP.</p>
                                     <a class="trading-facts-source" href="#contribucion">Ver mi contribución <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
                                 </header>
-                                <dl class="trading-facts-meta">
-                                    <div><dt>Periodo</dt><dd>2020</dd></div>
-                                    <div><dt>Empresa</dt><dd>IT Consultant</dd></div>
-                                    <div><dt>Tipo</dt><dd>Aplicación web empresarial</dd></div>
-                                    <div><dt>Rol</dt><dd>Full Stack .NET Developer</dd></div>
-                                    <div><dt>Integración</dt><dd>SAP Business One DI API</dd></div>
-                                    <div><dt>Disponibilidad</dt><dd>Proyecto interno; repositorio no público</dd></div>
-                                </dl>
+                                <ul class="trading-facts-list">
+                                    <li class="trading-facts-item">
+                                        <span class="trading-facts-icon" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none">
+                                                <rect stroke="currentColor" x="4" y="5.5" width="16" height="15" rx="2.5" />
+                                                <path stroke="currentColor" d="M8 3.5v4M16 3.5v4M4 10.5h16" />
+                                            </svg>
+                                        </span>
+                                        <span class="trading-facts-term">Año</span>
+                                        <span class="trading-facts-detail">2020</span>
+                                    </li>
+                                    <li class="trading-facts-item">
+                                        <span class="trading-facts-icon" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none">
+                                                <rect stroke="currentColor" x="3.5" y="7.5" width="17" height="12" rx="2.5" />
+                                                <path stroke="currentColor" d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3.5 13h17" />
+                                            </svg>
+                                        </span>
+                                        <span class="trading-facts-term">Proyecto</span>
+                                        <span class="trading-facts-detail">Aplicación web empresarial</span>
+                                    </li>
+                                    <li class="trading-facts-item">
+                                        <span class="trading-facts-icon" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none">
+                                                <circle stroke="currentColor" cx="12" cy="8.5" r="3.5" />
+                                                <path stroke="currentColor" d="M5 20c1.2-3.4 3.9-5 7-5s5.8 1.6 7 5" />
+                                            </svg>
+                                        </span>
+                                        <span class="trading-facts-term">Rol</span>
+                                        <span class="trading-facts-detail">Full Stack .NET Developer</span>
+                                    </li>
+                                    <li class="trading-facts-item">
+                                        <span class="trading-facts-icon" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24" fill="none">
+                                                <path stroke="currentColor" d="M12 3.5 3.5 8 12 12.5 20.5 8 12 3.5Z" />
+                                                <path stroke="currentColor" d="m4.5 12 7.5 4 7.5-4M4.5 16l7.5 4 7.5-4" />
+                                            </svg>
+                                        </span>
+                                        <span class="trading-facts-term">Integración</span>
+                                        <span class="trading-facts-detail">SAP Business One DI API</span>
+                                    </li>
+                                </ul>
                             </div>
                             <div class="trading-facts-stack">
                                 <h3>Tecnologías utilizadas</h3>
-                                <div class="trading-stack-groups">
+                                <div class="trading-stack-groups trading-stack-chips">
                                     <div class="trading-stack-group">
                                         <h4>Backend y despliegue</h4>
-                                        <ul><li>ASP.NET MVC</li><li>C#</li><li>IIS</li></ul>
+                                        <ul>
+                                            <li><i class="fab fa-microsoft" aria-hidden="true"></i>ASP.NET MVC</li>
+                                            <li><i class="fas fa-code" aria-hidden="true"></i>C#</li>
+                                            <li><i class="fas fa-server" aria-hidden="true"></i>IIS</li>
+                                        </ul>
                                     </div>
                                     <div class="trading-stack-group">
                                         <h4>Datos e integración</h4>
-                                        <ul><li>SQL Server</li><li>SAP B1 DI API</li></ul>
+                                        <ul>
+                                            <li><i class="fas fa-database" aria-hidden="true"></i>SQL Server</li>
+                                            <li><i class="fas fa-plug" aria-hidden="true"></i>SAP B1 DI API</li>
+                                        </ul>
                                     </div>
                                     <div class="trading-stack-group">
                                         <h4>Interfaz y documentos</h4>
-                                        <ul><li>JavaScript / jQuery</li><li>XML</li><li>PDF / Evidencias</li></ul>
+                                        <ul>
+                                            <li><i class="fab fa-js" aria-hidden="true"></i>JavaScript / jQuery</li>
+                                            <li><i class="fas fa-file-code" aria-hidden="true"></i>XML</li>
+                                            <li><i class="fas fa-file-pdf" aria-hidden="true"></i>PDF / Evidencias</li>
+                                        </ul>
                                     </div>
                                 </div>
                             </div>
                         </section>
-
-                        <div class="row justify-content-center">
+                            </div>
 
                             <div class="col-lg-12">
                                 <div class="cont md-mb50">
 
                                     <section class="trading-architecture" id="arquitectura" aria-labelledby="viaticos-architecture-title">
                                         <header class="trading-section-head">
-                                            <h2 id="viaticos-architecture-title">Arquitectura e integración</h2>
+                                            <h2 id="viaticos-architecture-title">Arquitectura e <em class="main-color">integración</em></h2>
                                             <p><span class="trading-section-lead">Del gasto al registro contable.</span><span class="trading-section-instruction">Selecciona una capa para explorar sus responsabilidades y conexiones.</span></p>
                                         </header>
                                         <div class="architecture-explorer viaticos-explorer" data-architecture data-architecture-initial="business">
@@ -429,10 +469,11 @@
                                                     <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 19 6.5v4.7c0 4.4-2.9 7.9-7 9.5-4.1-1.6-7-5.1-7-9.5V6.5l7-3Z"/><path d="m9 12.2 2 2 4-4.4"/></svg>
                                                 </span>
                                                 <div>
-                                                    <h2>Control operativo y trazabilidad</h2>
+                                                    <h2>Control operativo y <em class="main-color">trazabilidad</em></h2>
                                                     <p class="project-impact-intro">El área administrativa puede dar seguimiento a los gastos desde el portal.</p>
                                                 </div>
                                             </header>
+                                            <p class="project-impact-list-label">Validaciones y seguimiento</p>
                                             <ul class="project-impact-list">
                                                 <li>
                                                     <span class="project-impact-marker" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m3 8 3 3 7-7"/></svg></span>
@@ -447,10 +488,11 @@
                                                     <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="6" height="5" rx="1.2"/><rect x="14" y="5" width="6" height="5" rx="1.2"/><rect x="9" y="15" width="6" height="5" rx="1.2"/><path d="M7 10v2.5h10V10m-5 2.5V15"/></svg>
                                                 </span>
                                                 <div>
-                                                    <h2>Mi contribución</h2>
+                                                    <h2>Mi <em class="main-color">contribución</em></h2>
                                                     <p class="project-impact-intro">Trabajé en el flujo de viáticos, la integración financiera y la puesta en producción.</p>
                                                 </div>
                                             </header>
+                                            <p class="project-impact-list-label">En qué trabajé</p>
                                             <ul class="project-impact-list">
                                                 <li>
                                                     <span class="project-impact-marker" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m3 8 3 3 7-7"/></svg></span>
@@ -481,6 +523,7 @@
                                                     <p class="project-impact-intro">Se redujeron los procesos manuales y mejoró la visibilidad del ciclo de gasto.</p>
                                                 </div>
                                             </header>
+                                            <p class="project-impact-list-label">Qué permite</p>
                                             <ul class="project-impact-list project-impact-result-list">
                                                 <li>
                                                     <span class="project-impact-marker" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m3 8 3 3 7-7"/></svg></span>
@@ -594,56 +637,48 @@
             let heroTimer;
             const heroSlides = [...viaticosHero.querySelectorAll('.project-hero-slide')];
             const auraTracks = [...viaticosHero.querySelectorAll('.project-aura-track')];
-            const carousel = viaticosHero.parentElement;
-            const motionButton = carousel.querySelector('.project-hero-motion');
-            const caption = carousel.querySelector('.project-hero-caption');
+            const motionButton = viaticosHero.querySelector('.project-hero-motion');
             const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-            if (heroSlides.length && motionButton && caption) {
-                const advanceHero = () => {
-                    heroSlides[slideIndex].hidden = true;
-                    slideIndex = (slideIndex + 1) % heroSlides.length;
-                    heroSlides[slideIndex].hidden = false;
-                    caption.textContent = heroSlides[slideIndex].dataset.caption;
-                    auraTurns += 1;
-                    auraTracks.forEach(track => {
-                        const start = track.classList.contains('project-aura-orange') ? 12 : -38;
-                        track.style.strokeDashoffset = start - auraTurns * 50;
-                    });
-                };
-                const updateHero = () => {
-                    const playing = heroVisible && !heroPaused && !document.hidden && !reducedMotion.matches;
-                    motionButton.hidden = reducedMotion.matches;
-                    motionButton.textContent = heroPaused ? 'Reanudar carrusel de capturas' : 'Pausar carrusel de capturas';
-                    auraTracks.forEach(track => {
-                        if (!track.getAnimations) return;
-                        track.getAnimations().forEach(animation => {
-                            if (playing && animation.playState === 'paused') animation.play();
-                            if (!playing && animation.playState === 'running') animation.pause();
-                        });
-                    });
-                    if (playing && !heroTimer) heroTimer = window.setInterval(advanceHero, 5000);
-                    if (!playing && heroTimer) {
-                        window.clearInterval(heroTimer);
-                        heroTimer = null;
-                    }
-                };
-
-                motionButton.addEventListener('click', () => {
-                    heroPaused = !heroPaused;
-                    motionButton.setAttribute('aria-pressed', String(heroPaused));
-                    updateHero();
+            const advanceHero = () => {
+                heroSlides[slideIndex].hidden = true;
+                slideIndex = (slideIndex + 1) % heroSlides.length;
+                heroSlides[slideIndex].hidden = false;
+                auraTurns += 1;
+                auraTracks.forEach(track => {
+                    const start = track.classList.contains('project-aura-orange') ? 12 : -38;
+                    track.style.strokeDashoffset = start - auraTurns * 50;
                 });
-                if ('IntersectionObserver' in window) {
-                    new IntersectionObserver(([entry]) => {
-                        heroVisible = entry.isIntersecting;
-                        updateHero();
-                    }, { threshold: 0.1 }).observe(viaticosHero);
+            };
+            const updateHero = () => {
+                const playing = heroVisible && !heroPaused && !document.hidden && !reducedMotion.matches;
+                auraTracks.forEach(track => {
+                    if (!track.getAnimations) return;
+                    track.getAnimations().forEach(animation => {
+                        if (playing && animation.playState === 'paused') animation.play();
+                        if (!playing && animation.playState === 'running') animation.pause();
+                    });
+                });
+                if (playing && !heroTimer) heroTimer = window.setInterval(advanceHero, 5000);
+                if (!playing && heroTimer) {
+                    window.clearInterval(heroTimer);
+                    heroTimer = null;
                 }
-                document.addEventListener('visibilitychange', updateHero);
-                reducedMotion.addEventListener('change', updateHero);
+            };
+            motionButton.addEventListener('click', () => {
+                heroPaused = !heroPaused;
+                motionButton.setAttribute('aria-pressed', String(heroPaused));
+                motionButton.textContent = heroPaused ? 'Reanudar animación' : 'Pausar animación';
                 updateHero();
+            });
+            if ('IntersectionObserver' in window) {
+                new IntersectionObserver(([entry]) => {
+                    heroVisible = entry.isIntersecting;
+                    updateHero();
+                }, { threshold: 0.1 }).observe(viaticosHero);
             }
+            document.addEventListener('visibilitychange', updateHero);
+            reducedMotion.addEventListener('change', updateHero);
+            updateHero();
         }
     </script>
 </body>
