@@ -199,7 +199,54 @@
     line-height: var(--leading-body);
     font-variant-numeric: tabular-nums;
 }
-.trading-facts-stack { margin-top: var(--facts-section-gap); padding-top: var(--facts-group-gap); border-top: 1px solid var(--trading-rule); }
+.trading-facts-list {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.trading-facts-item {
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 18px;
+    align-items: center;
+    padding: 14px 0;
+}
+.trading-facts-icon {
+    display: grid;
+    grid-row: 1 / 3;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border: 1px solid var(--trading-rule);
+    border-radius: 14px;
+    background: var(--trading-panel);
+    color: var(--trading-muted);
+}
+.trading-facts-icon svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.trading-facts-term {
+    color: var(--trading-paper);
+    font-size: var(--text-body);
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: var(--tracking-body);
+}
+.trading-facts-detail {
+    margin-top: 4px;
+    color: var(--trading-muted);
+    font-size: var(--text-body-sm);
+    line-height: 1.45;
+    font-variant-numeric: tabular-nums;
+}
+.trading-facts-stack { margin-bottom: var(--facts-section-gap); padding-bottom: var(--facts-group-gap); border-bottom: 1px solid var(--trading-rule); border-top: 1px solid var(--trading-rule); margin-top: var(--facts-section-gap); padding-top: var(--facts-group-gap); }
 .trading-facts-stack h3 { margin: 0 0 24px; color: var(--trading-paper); font-size: var(--text-heading-sm); font-weight: 500; line-height: var(--leading-heading-sm); }
 .trading-stack-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--facts-group-gap); }
 .trading-stack-group h4 {
@@ -212,10 +259,52 @@
 }
 .trading-stack-group ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
 .trading-stack-group li { color: var(--trading-paper); font-size: var(--text-body); line-height: var(--leading-body); }
+
+/* Tecnologías en chips; el puntero enciende el icono. */
+.trading-stack-chips { grid-template-columns: 1fr; gap: 18px; }
+.trading-stack-chips .trading-stack-group {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 10px 24px;
+    align-items: start;
+}
+.trading-stack-chips .trading-stack-group h4 { margin: 9px 0 0; }
+.trading-stack-chips .trading-stack-group ul { display: flex; flex-wrap: wrap; gap: 8px; }
+.trading-stack-chips .trading-stack-group li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 13px;
+    border: 1px solid var(--trading-rule);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .025);
+    color: var(--trading-paper);
+    font-size: var(--text-body-sm);
+    line-height: 1.4;
+    letter-spacing: var(--tracking-small);
+    transition: border-color .18s ease, background-color .18s ease;
+}
+.trading-stack-chips .trading-stack-group li > i {
+    color: var(--trading-muted);
+    font-size: 12px;
+    line-height: 1;
+    transition: color .18s ease;
+}
+@media (hover: hover) {
+    .trading-stack-chips .trading-stack-group li:hover {
+        border-color: #5c5e52;
+        background: rgba(255, 255, 255, .06);
+    }
+    .trading-stack-chips .trading-stack-group li:hover > i { color: var(--trading-accent); }
+}
 .trading-facts :is(h2, h4, p, dt, dd, li) { overflow-wrap: anywhere; }
 @container (max-width: 20rem) {
     .trading-facts-meta { grid-template-columns: 1fr; }
+    .trading-facts-item { grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; }
+    .trading-facts-icon { width: 40px; height: 40px; border-radius: 12px; }
     .trading-facts .trading-stack-group { grid-template-columns: 1fr; gap: 12px; }
+    .trading-facts .trading-stack-chips .trading-stack-group { gap: 10px; }
+    .trading-facts .trading-stack-chips .trading-stack-group h4 { margin: 0; }
 }
 
 .trading-architecture { margin: 0 0 112px; }
@@ -409,6 +498,8 @@
     .trading-case-nav a,
     .trading-facts-source,
     .trading-facts-meta dt,
+    .trading-facts-term,
+    .trading-facts-detail,
     .trading-stack-group h4,
     .architecture-toolbar,
     .architecture-reset,
@@ -441,6 +532,8 @@
     .trading-facts-overview { grid-template-columns: 1fr; gap: var(--facts-section-gap); }
     .trading-stack-groups { grid-template-columns: 1fr; }
     .trading-stack-group { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px; }
+    .trading-stack-chips .trading-stack-group { grid-template-columns: 1fr; gap: 10px; }
+    .trading-stack-chips .trading-stack-group h4 { margin: 0; }
     .trading-stack-group h4 { margin: 0; }
     .trading-section-head { display: block; margin-bottom: 28px; }
     .trading-section-head p { margin: 24px 0 0; }

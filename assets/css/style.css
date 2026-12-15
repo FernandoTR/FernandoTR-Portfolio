@@ -6190,6 +6190,7 @@ img.left {
 /* TradingBook case study */
 .project-trading {
   padding: 88px 0 96px;
+  overflow-x: clip;
 }
 
 .project-trading .caption {
@@ -6368,6 +6369,7 @@ img.left {
   line-height: 1.75;
 }
 
+/* Captura del hero a todo el ancho de la ventana (full-bleed). */
 .project-trading .project-hero-shell {
   margin: 44px 0 64px !important;
   isolation: isolate;
@@ -6395,7 +6397,7 @@ img.left {
 
 .project-trading .project-hero-shell a,
 .project-trading .project-hero-shell img {
-  border-radius: 10px;
+ border-radius: 10px;
 }
 
 .project-trading .project-hero-slide[hidden] {
@@ -6557,7 +6559,7 @@ img.left {
   }
 
   .project-trading .project-hero-shell {
-    margin: 32px 0 48px !important;
+      margin: 32px 0 48px !important;
   }
 
   .project-trading .project-hero-actions {
