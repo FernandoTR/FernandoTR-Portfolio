@@ -162,6 +162,22 @@
 .project-core.has-orbits .core-orbital-dots { visibility: visible; }
 .project-core-routes { opacity: 0; }
 .core-center-mark { opacity: var(--route-opacity, 0); }
+.core-plate-index {
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: .24em;
+    fill: #96917f;
+    opacity: var(--route-opacity, 0);
+    transition: fill 220ms var(--engineering-ease), filter 220ms var(--engineering-ease);
+}
+.core-plate-index-size-01 {
+    font-size: 20px;
+}
+.is-hot .core-plate-index {
+    fill: #e69955;
+    filter: drop-shadow(0 0 5px #e6995580);
+}
 .core-connector path { stroke: #777466; stroke-width: 1; }
 .core-connector-tip { fill: #a8a394; }
 .core-connector-node, .core-connector-halo, .core-connector-bead { fill: #e69955; }

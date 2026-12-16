@@ -10,6 +10,16 @@
     const scene = core.querySelector('.project-core-scene');
     const art = core.querySelector('.project-core-art');
     const hero = core.closest('#home');
+    cards.querySelectorAll('a').forEach((link, index) => {
+        const plate = art.querySelector(`[data-plate="${index}"]`);
+        if (!plate) return;
+        const hot = () => plate.classList.add('is-hot');
+        const cool = () => plate.classList.remove('is-hot');
+        link.addEventListener('pointerenter', hot);
+        link.addEventListener('pointerleave', cool);
+        link.addEventListener('focus', hot);
+        link.addEventListener('blur', cool);
+    });
     const floorLight = hero.querySelector('.hero-floor-light');
     const floor = hero.querySelector('.hero-floor');
     const litGrid = floor.querySelector('.hero-floor-lit');
@@ -171,6 +181,7 @@
 
     function close() {
         pinned = hovered = false;
+        art.querySelectorAll('[data-plate].is-hot').forEach(plate => plate.classList.remove('is-hot'));
         if (cards.contains(document.activeElement)) toggle.focus();
         update();
     }
