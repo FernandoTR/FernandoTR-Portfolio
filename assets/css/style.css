@@ -3261,9 +3261,27 @@ img.left {
     .navbar .collapse:not(.show) {
       display: none !important; }
     .navbar .navbar-toggler {
-      position: absolute;
-      right: 15px;
-      top: 15px; }
+      position: static;
+      display: -webkit-inline-box;
+      display: -ms-inline-flexbox;
+      display: inline-flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+      -webkit-box-pack: end;
+      -ms-flex-pack: end;
+      justify-content: flex-end;
+      -ms-flex-negative: 0;
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      min-height: 44px;
+      margin-top: -8.5px;
+      margin-bottom: -8.5px;
+      margin-left: auto;
+      padding: 0;
+      line-height: 1; }
     .navbar .navbar-collapse {
       background: #141514;
       border: 1px solid rgba(255, 255, 255, 0.05);

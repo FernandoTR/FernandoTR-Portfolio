@@ -426,10 +426,12 @@ $(window).on("load", function () {
     ============================================================================= */
 
     var body = $('body');
-    body.addClass('loaded');
-    setTimeout(function () {
-        body.removeClass('loaded');
-    }, 1500);
+    if ($('.loader-wrap').length) {
+        body.addClass('loaded');
+        setTimeout(function () {
+            body.removeClass('loaded');
+        }, 1500);
+    }
 
 
     /* =============================================================================
@@ -727,6 +729,7 @@ $(function () {
     ============================================================================= */
 
     const svg = document.getElementById("svg");
+    if (svg && document.querySelector(".loader-wrap")) {
     const tl = gsap.timeline();
     const curve = "M0 502S175 272 500 272s500 230 500 230V0H0Z";
     const flat = "M0 2S175 1 500 1s500 1 500 1V0H0Z";
@@ -781,6 +784,7 @@ $(function () {
         },
         "-=1.5"
     );
+    }
 
 });
 
