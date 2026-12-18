@@ -498,7 +498,7 @@
     .engineering-home .navbar .navbar-collapse { flex-basis: 100%; background: #141514; border-radius: 8px; padding-inline: 12px; }
     .engineering-home .navbar .navbar-nav .nav-link { font-size: 14px; }
     .engineering-home .navbar .navbar-nav { margin-inline: 0; }
-    .engineering-home #home { grid-template-columns: minmax(0, 1fr); padding-top: 52px; gap: 40px; }
+    .engineering-home #home { grid-template-columns: minmax(0, 1fr); padding-top: 121px; gap: 40px; }
 }
 
 @media (max-width: 575px) {
@@ -506,7 +506,7 @@
     .engineering-home .navbar.nav-scroll .container-xxl { padding-inline: 14px; }
     .engineering-home .navbar .logo img { width: 30px; }
     .engineering-brand { font-size: 13px; }
-    .engineering-home #home { padding-top: 36px; padding-bottom: 12px; gap: 40px; }
+    .engineering-home #home { padding-top: 101px; padding-bottom: 12px; gap: 40px; }
     .engineering-home #home .hero-role { margin-top: 18px; }
     .engineering-home #home .hero-lead { margin-top: 18px; }
     .engineering-home #home .hero-actions { gap: 10px; margin-top: 24px; }

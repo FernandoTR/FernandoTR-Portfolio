@@ -36,6 +36,7 @@
     .trading-navbar .navbar-collapse { flex-basis: 100%; padding-inline: 12px; border-radius: 8px; background: #141514; }
     .trading-navbar .navbar-nav .nav-link { font-size: 14px; }
     .trading-navbar .navbar-nav { margin-inline: 0; }
+    .project.section-padding { padding-top: calc(88px + 69px); }
 }
 
 @media (max-width: 575px) {
@@ -43,6 +44,7 @@
     .trading-navbar.nav-scroll .container-xxl { padding-inline: 14px; }
     .trading-navbar .logo img { width: 30px; }
     .trading-navbar .engineering-brand { font-size: 13px; }
+    .project.section-padding { padding-top: calc(88px + 65px); }
 }
 
 .trading-intro h1 { color: var(--trading-paper); }

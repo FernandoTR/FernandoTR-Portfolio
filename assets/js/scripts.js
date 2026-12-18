@@ -218,23 +218,45 @@ $(function () {
         $(this).attr("aria-expanded", String(!expanded));
     });
 
-    wind.on("scroll", function () {
+    function updateNavbarOnScroll() {
 
         var bodyScroll = wind.scrollTop(),
             navbar = $(".navbar"),
             logo = $(".navbar.change .logo> img");
 
-        if (bodyScroll > 300) {
+        navbar.toggleClass("nav-scroll", bodyScroll > 300);
+        navbar.toggleClass("nav-scrolled", bodyScroll > 8);
+        logo.attr('src', bodyScroll > 300 ? 'assets/imgs/logo-dark.png' : 'assets/imgs/logo-light.png');
+    }
 
-            navbar.addClass("nav-scroll");
-            logo.attr('src', 'assets/imgs/logo-dark.png');
+    wind.on("scroll", updateNavbarOnScroll);
+    updateNavbarOnScroll();
 
-        } else {
+    var navbarProgress = document.querySelector('.navbar-progress span');
+    var navbarProgressFramePending = false;
 
-            navbar.removeClass("nav-scroll");
-            logo.attr('src', 'assets/imgs/logo-light.png');
-        }
-    });
+    function updateNavbarProgress() {
+        navbarProgressFramePending = false;
+        if (!navbarProgress) return;
+        var scrollTop = wind.scrollTop();
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        var progress = maxScroll > 0 ? scrollTop / maxScroll : 0;
+        progress = Math.min(1, Math.max(0, progress));
+        navbarProgress.style.transform = 'scaleX(' + progress + ')';
+    }
+
+    function scheduleNavbarProgress() {
+        if (navbarProgressFramePending) return;
+        navbarProgressFramePending = true;
+        window.requestAnimationFrame(updateNavbarProgress);
+    }
+
+    if (navbarProgress) {
+        wind.on("scroll", scheduleNavbarProgress);
+        wind.on("resize", scheduleNavbarProgress);
+        wind.on("load", updateNavbarProgress);
+        updateNavbarProgress();
+    }
 
     function noScroll() {
         window.scrollTo(0, 0);
