@@ -18,7 +18,7 @@
 .trading-navbar .navbar-nav { margin-inline: auto; }
 .trading-navbar .navbar-nav .nav-link { margin: 0; padding-inline: 12px; border: 0; font-size: 13px; }
 .trading-navbar .navbar-nav .nav-link.active { color: #e69955; }
-.trading-navbar .butn { transform: none; border: 1px solid #626357; border-radius: 6px; background: transparent; color: #ece9df; }
+.trading-navbar .butn:not(.shiny-btn) { transform: none; border: 1px solid #626357; border-radius: 6px; background: transparent; color: #ece9df; }
 .trading-navbar.nav-scroll .container-xxl { max-width: 1440px; padding-inline: 24px; }
 .trading-navbar.nav-scroll .logo-hide { width: auto; margin-right: 0; }
 
@@ -48,7 +48,7 @@
 }
 
 .trading-intro h1 { color: var(--trading-paper); }
-.trading-navbar .butn { line-height: var(--leading-heading-sm); }
+.trading-navbar .butn:not(.shiny-btn) { line-height: var(--leading-heading-sm); }
 .trading-explore {
     display: inline-flex;
     align-items: center;

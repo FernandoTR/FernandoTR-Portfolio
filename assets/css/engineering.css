@@ -25,7 +25,7 @@
 .engineering-home .navbar .navbar-nav { margin-inline: auto; }
 .engineering-home .navbar .navbar-nav .nav-link { font-size: 13px; padding-inline: 12px; margin: 0; border: 0; }
 .engineering-home .navbar .navbar-nav .nav-link.active { color: #e69955; }
-.engineering-home .navbar .butn {
+.engineering-home .navbar .butn:not(.shiny-btn) {
     border: 1px solid #626357;
     border-radius: 6px;
     line-height: var(--leading-heading-sm);
@@ -498,6 +498,7 @@
     .engineering-home .navbar .navbar-collapse { flex-basis: 100%; background: #141514; border-radius: 8px; padding-inline: 12px; }
     .engineering-home .navbar .navbar-nav .nav-link { font-size: 14px; }
     .engineering-home .navbar .navbar-nav { margin-inline: 0; }
+    .engineering-home .navbar .navbar-collapse .butn-presv { margin-bottom: 12px; }
     .engineering-home #home { grid-template-columns: minmax(0, 1fr); padding-top: 121px; gap: 40px; }
 }
 

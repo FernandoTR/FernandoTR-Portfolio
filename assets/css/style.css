@@ -339,6 +339,162 @@ img {
   .butn .rolling-text {
     margin-bottom: -5px; }
 
+/* Shiny CTA — adaptación del "Gleam / Shiny Button" (21st.dev) */
+@property --shiny-angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+@property --shiny-offset {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+@property --shiny-arc {
+    syntax: "<percentage>";
+    initial-value: 5%;
+    inherits: false;
+}
+@property --shiny-shine {
+    syntax: "<color>";
+    initial-value: #fff1e0;
+    inherits: false;
+}
+
+.navbar .butn.shiny-btn {
+    --shiny-base: #0e0f0f;
+    --shiny-inset: #1a1818;
+    --shiny-label: #ece9df;
+    --shiny-accent: #e69955;
+    --shiny-accent-soft: #ffc48f;
+    --shiny-duration: 8s;
+    --shiny-ease: .8s cubic-bezier(0.25, 1, 0.5, 1);
+
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 11px 24px;
+    font-size: var(--text-control);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--shiny-label) !important;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    background:
+        linear-gradient(var(--shiny-base), var(--shiny-base)) padding-box,
+        conic-gradient(
+            from calc(var(--shiny-angle, 0deg) - var(--shiny-offset, 0deg)),
+            transparent,
+            var(--shiny-accent) var(--shiny-arc, 5%),
+            var(--shiny-shine, #fff1e0) calc(var(--shiny-arc, 5%) * 2),
+            var(--shiny-accent) calc(var(--shiny-arc, 5%) * 3),
+            transparent calc(var(--shiny-arc, 5%) * 4)
+        ) border-box;
+    box-shadow: inset 0 0 0 1px var(--shiny-inset);
+    transform: none;
+}
+
+.navbar .butn.shiny-btn:active {
+    transform: translateY(1px);
+}
+
+.navbar .butn.shiny-btn::after,
+.navbar .butn.shiny-btn > span::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+/* Destello diagonal giratorio */
+.navbar .butn.shiny-btn::after {
+    width: 100%;
+    aspect-ratio: 1;
+    background: linear-gradient(-50deg, transparent, var(--shiny-accent), transparent);
+    -webkit-mask-image: radial-gradient(circle at bottom, transparent 40%, black);
+    mask-image: radial-gradient(circle at bottom, transparent 40%, black);
+    opacity: .32;
+}
+
+/* Resplandor interior que respira */
+.navbar .butn.shiny-btn > span {
+    z-index: 1;
+}
+
+.navbar .butn.shiny-btn > span::before {
+    --shiny-glow-size: calc(100% + 1rem);
+    width: var(--shiny-glow-size);
+    height: var(--shiny-glow-size);
+    box-shadow: inset 0 -0.7ex 0.9rem 2px var(--shiny-accent);
+    border-radius: inherit;
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .navbar .butn.shiny-btn {
+        animation: shiny-sweep var(--shiny-duration) linear infinite;
+        transition:
+            --shiny-offset var(--shiny-ease),
+            --shiny-arc var(--shiny-ease),
+            --shiny-shine var(--shiny-ease);
+    }
+    .navbar .butn.shiny-btn::after {
+        animation: shiny-shimmer var(--shiny-duration) linear infinite;
+    }
+    .navbar .butn.shiny-btn > span::before {
+        animation: shiny-breathe calc(var(--shiny-duration) * 1.5) linear infinite;
+        transition: opacity var(--shiny-ease);
+    }
+
+    .navbar .butn.shiny-btn:focus-visible {
+        --shiny-arc: 14%;
+        --shiny-offset: 55deg;
+        --shiny-shine: var(--shiny-accent-soft);
+        animation-duration: 14s;
+    }
+    .navbar .butn.shiny-btn:focus-visible::after {
+        animation-duration: 14s;
+    }
+    .navbar .butn.shiny-btn:focus-visible > span::before {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+    .navbar .butn.shiny-btn:hover {
+        --shiny-arc: 14%;
+        --shiny-offset: 55deg;
+        --shiny-shine: var(--shiny-accent-soft);
+        animation-duration: 14s;
+    }
+    .navbar .butn.shiny-btn:hover::after {
+        animation-duration: 14s;
+    }
+    .navbar .butn.shiny-btn:hover > span::before {
+        opacity: 1;
+    }
+}
+
+@keyframes shiny-sweep {
+    to { --shiny-angle: 360deg; }
+}
+
+@keyframes shiny-shimmer {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes shiny-breathe {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.06); }
+}
+
 /* Cursor
 -----------------------------------------------------------------*/
 .hover-this .hover-anim {
@@ -5562,20 +5718,16 @@ img.left {
     backdrop-filter: blur(8px);
 }
 
-.butn-presv a {
+.butn-presv a:not(.shiny-btn) {
   background: #bbbaa6 !important;
   color: #0B0B0B !important; /* TEXTO OSCURO */
   border: 1px solid #bbbaa6;
 }
 
-.butn-presv a:hover {   
+.butn-presv a:not(.shiny-btn):hover {
   border-color: #bbbaa6 !important;
   color: #bbbaa6 !important;
   background: transparent;
-}
-
-.butn-presv a:hover {
-  color: #bbbaa6 !important;
 }
 
 /* =========================
