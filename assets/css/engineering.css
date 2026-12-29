@@ -13,7 +13,6 @@
 .engineering-home :is(a, button, input, textarea):focus-visible { outline: 2px solid #e69955; outline-offset: 5px; }
 .engineering-home :is(input, textarea) { caret-color: #e69955; }
 .engineering-home .cursor { display: none; }
-.engineering-home .loader-wrap { display: none; }
 .engineering-home .container-xxl { max-width: 1440px; padding-inline: 48px; }
 .engineering-home .navbar { padding-block: 24px; }
 .engineering-home .navbar > .container-xxl > .row > .col-12 { display: flex; align-items: center; gap: 30px; }
