@@ -33,7 +33,7 @@ Cada caso presenta el problema, la solución técnica, la aportación de Fernand
 - **Perfil y trayectoria:** experiencia profesional, formación, certificaciones, enlaces profesionales y CV en PDF.
 - **Proyectos con evidencia:** cuadrícula adaptable y cinco casos de estudio independientes con galerías GLightbox.
 - **Contacto:** Web3Forms y hCaptcha, validación de campos y estados de envío, éxito y error.
-- **Experiencia visual:** tema oscuro, navegación adaptable, animaciones con soporte para movimiento reducido y efectos Three.js de carga condicional.
+- **Experiencia visual:** tema oscuro, navegación adaptable y animaciones CSS/SVG/JavaScript propias con soporte para movimiento reducido.
 - **Optimización y SEO:** imágenes WebP con fallbacks PNG/JPG, carga diferida, canonical, Open Graph, Twitter Cards y JSON-LD.
 - **Analítica:** Umami Cloud para visitas y eventos de proyectos, CV y contacto, con [aviso de privacidad](privacidad.html).
 
@@ -42,8 +42,8 @@ Cada caso presenta el problema, la solución técnica, la aportación de Fernand
 | Área | Implementación |
 | --- | --- |
 | Base | HTML5, CSS3 y JavaScript; contenido en español de México (`es-MX`) |
-| Interfaz | Bootstrap, jQuery, Font Awesome y GLightbox |
-| Animación | GSAP y Three.js; estilos y scripts propios |
+| Interfaz | Bootstrap (CSS), jQuery, Font Awesome y GLightbox |
+| Animación | CSS, SVG y JavaScript propios |
 | Servicios externos | Web3Forms, hCaptcha, Umami Cloud y Google Fonts |
 | Publicación | GitHub Pages con dominio personalizado |
 
@@ -108,7 +108,7 @@ El formulario, las fuentes de Google y la analítica usan servicios externos y r
     ├── docs/FernandoTorres_CV.pdf
     ├── fonts/                  # Fuentes de iconos locales
     ├── imgs/                   # Logo, retrato, tecnologías y capturas en works/
-    ├── js/                     # scripts.js, bibliotecas y efectos visuales
+    ├── js/                     # scripts.js, ScrollIt, GLightbox y scripts propios
     └── projects/               # Cinco casos de estudio y project-template.html
 ```
 
@@ -117,7 +117,7 @@ El formulario, las fuentes de Google y la analítica usan servicios externos y r
 ### Contenido y diseño
 
 - Edita perfil, experiencia, tarjetas de proyectos y contacto en [`index.html`](index.html).
-- Ajusta los estilos en [`assets/css/style.css`](assets/css/style.css) y el comportamiento compartido en [`assets/js/scripts.js`](assets/js/scripts.js). Los inicializadores del formulario y la carga condicional de Three.js están en `index.html`.
+- Ajusta los estilos en [`assets/css/style.css`](assets/css/style.css) y el comportamiento compartido en [`assets/js/scripts.js`](assets/js/scripts.js). Los inicializadores del formulario están en `index.html`.
 - Sustituye el CV en `assets/docs/FernandoTorres_CV.pdf` y conserva las rutas de sus enlaces.
 - Consulta [`DESIGN.md`](DESIGN.md), [`PRODUCT.md`](PRODUCT.md) y las [especificaciones](specs/) para mantener la identidad y las decisiones del sitio.
 
