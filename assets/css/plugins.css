@@ -16,11 +16,5 @@
 /* == bootstrap == */
 @import url("plugins/bootstrap.min.css");
 
-/* == animate css == */
-@import url("plugins/animate.min.css");
-
 /* == fontawesome icon font == */
 @import url("plugins/fontawesome-all.min.css");
-
-/* == swiper == */
-@import url("plugins/swiper.min.css");

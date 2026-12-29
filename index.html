@@ -67,10 +67,10 @@
         rel="stylesheet">
 
     <!-- Plugins -->
-    <link rel="stylesheet" href="assets/css/plugins.css">
+    <link rel="stylesheet" href="assets/css/plugins.css?v=20261229-limpieza">
 
     <!-- Core Style Css -->
-    <link rel="stylesheet" href="assets/css/style.css?v=20261218-shared-shiny-2">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261229-limpieza">
     <link rel="stylesheet" href="assets/css/engineering.css?v=20261229-home-intro">
     <link rel="stylesheet" href="assets/css/contact.css?v=20261208-chat">
     <link rel="stylesheet" href="assets/css/typography.css?v=20261209-certifications">
@@ -1029,7 +1029,7 @@
     <script src="assets/js/jquery-migrate-3.4.0.min.js"></script>
 
     <!-- plugins -->
-    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/plugins.js?v=20261229-limpieza"></script>
 
     <!-- Load captcha only as the contact form approaches the viewport. -->
     <script>
@@ -1062,92 +1062,11 @@
 
     <!-- custom scripts -->
     <script src="assets/js/home-intro.js?v=20261229-home-intro"></script>
-    <script src="assets/js/scripts.js?v=20261218-fixed-navbar-progress-3"></script>
+    <script src="assets/js/scripts.js?v=20261229-limpieza"></script>
     <script src="assets/js/engineering.js?v=20261216-core-plate-numbers"></script>
     <script src="assets/js/hairline-kernel.js"></script>
     <script src="assets/js/skills-relay-host.js?v=20261208-stack-tour"></script>
     <script type="module" src="assets/js/skills-relay.js?v=20261208-stack-tour"></script>
-
-    <script>
-        (function () {
-            const homeWave = document.getElementById("home_wave");
-            const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-            const coarsePointer = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
-            const saveData = navigator.connection && navigator.connection.saveData;
-
-            if (!homeWave || reduceMotion || coarsePointer || saveData || window.innerWidth < 992) {
-                return;
-            }
-
-            function loadScript(src) {
-                return new Promise(function (resolve, reject) {
-                    const script = document.createElement("script");
-                    script.src = src;
-                    script.async = true;
-                    script.onload = resolve;
-                    script.onerror = reject;
-                    document.body.appendChild(script);
-                });
-            }
-
-            function loadHeroEffect() {
-                loadScript("assets/js/three.min.js")
-                    .then(function () { return loadScript("assets/js/cdemo.js"); })
-                    .then(function () {
-                        if (!window.THREE) return;
-                        var canvas = document.querySelector(".hero-webgl");
-                        if (!canvas) return;
-
-                        var scene = new THREE.Scene();
-                        var camera = new THREE.PerspectiveCamera(42, 1, .1, 100);
-                        camera.position.z = 4.8;
-                        var renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
-                        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-                        var points = [];
-                        for (var i = 0; i < 900; i++) {
-                            var y = 1 - (i / 899) * 2;
-                            var radius = Math.sqrt(1 - y * y);
-                            var angle = i * 2.399963;
-                            points.push(Math.cos(angle) * radius, y, Math.sin(angle) * radius);
-                        }
-                        var geometry = new THREE.BufferGeometry();
-                        geometry.setAttribute("position", new THREE.Float32BufferAttribute(points, 3));
-                        var material = new THREE.PointsMaterial({ color: 0xbbbaa6, size: .026, transparent: true, opacity: .52, sizeAttenuation: true });
-                        var orb = new THREE.Points(geometry, material);
-                        orb.rotation.z = -.22;
-                        scene.add(orb);
-                        var pointer = { x: 0, y: 0 };
-                        window.addEventListener("pointermove", function (event) {
-                            pointer.x = (event.clientX / window.innerWidth - .5) * 2;
-                            pointer.y = (event.clientY / window.innerHeight - .5) * 2;
-                        }, { passive: true });
-                        function resize() {
-                            var rect = canvas.parentElement.getBoundingClientRect();
-                            renderer.setSize(rect.width, rect.height, false);
-                            camera.aspect = rect.width / rect.height;
-                            camera.updateProjectionMatrix();
-                        }
-                        function render(time) {
-                            orb.rotation.y = time * .00012 + pointer.x * .18;
-                            orb.rotation.x = pointer.y * .08;
-                            renderer.render(scene, camera);
-                            if (document.visibilityState !== "hidden") window.requestAnimationFrame(render);
-                        }
-                        resize();
-                        window.addEventListener("resize", resize, { passive: true });
-                        canvas.classList.add("is-ready");
-                        window.requestAnimationFrame(render);
-                    })
-                    .catch(function () {});
-            }
-
-            if ("requestIdleCallback" in window) {
-                window.requestIdleCallback(loadHeroEffect, { timeout: 2000 });
-            } else {
-                window.setTimeout(loadHeroEffect, 1000);
-            }
-        })();
-    </script>
 
     <!-- contact form -->
     <script>

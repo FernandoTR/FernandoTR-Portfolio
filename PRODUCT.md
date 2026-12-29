@@ -27,7 +27,7 @@ Los visitantes consultan el perfil, experiencia profesional, tecnologías y cert
 - Sitio estático HTML, CSS y JavaScript publicado mediante GitHub Pages. No hay build, gestor de paquetes, pruebas automatizadas ni CI configurados.
 - Dominio de producción: `https://fernandotorres.lat/`. Canonical, Open Graph, Twitter y JSON-LD deben mantenerse alineados con él.
 - La home está en `index.html`; los casos de estudio están en `assets/projects/`. `project-template.html` es una plantilla interna con `noindex, nofollow`.
-- Carrusel de proyectos con Swiper y galerías con GLightbox. Conservar sus atributos de inicialización y el orden de scripts indicado en `AGENTS.md`.
+- Cuadrícula de proyectos en la home y galerías con GLightbox en los casos de estudio. Conservar sus atributos de inicialización y el orden de scripts indicado en `AGENTS.md`.
 - Formulario con Web3Forms, hCaptcha, validación y estados de envío. Preservar los contratos de campos, IDs y mensajes con su JavaScript.
 - Mantener imágenes WebP y sus fallbacks PNG/JPG; sincronizar referencias entre home y casos de estudio.
 - Servir localmente desde la raíz por HTTP con `py -m http.server 8080`; verificar las superficies modificadas en escritorio y móvil.
